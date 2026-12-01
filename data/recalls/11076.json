@@ -1,0 +1,80 @@
+{
+ "record": {
+  "RecallID": 11076,
+  "RecallNumber": "27106",
+  "RecallDate": "2026-11-25T00:00:00",
+  "Description": "This recall involves Easymake-branded adult portable bed rails, Model HC030-3. The recalled bed rails have a white frame with gray foam rubber grips or black foam rubber grips. The bed rails measure about 31.31 inches wide and 39.37 inches high. “Brand: easymake” and “Model: HC030-3” are printed on the packaging and on a white label on the bottom rail of the product.",
+  "URL": "https://cpsc.gov/Recalls/2027/YiHe-US-Recalls-Easymake-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "Title": "YiHe-US Recalls Easymake Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+  "ConsumerContact": "YiHe-US by email at FWproductrecall@163.com.",
+  "LastPublishDate": "2026-11-25T00:00:00",
+  "Products": [
+   {
+    "Name": "Easymake Adult Portable Bed Rails",
+    "Description": "",
+    "Model": "",
+    "Type": "Adult Bed Rails",
+    "CategoryID": "1791",
+    "NumberOfUnits": "About 4,499"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YiHe-US1.png?VersionId=7vMmbnrx3UaZxSkCRksOyGvhKV0QZbYc",
+    "Caption": "Recalled Easymake Bed Rail"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YiHe-US2.jpg?VersionId=yqPM7BPCc7p7Quz4B1g4Nfw6dP3U62RU",
+    "Caption": "Recalled Easymake Bed Rail (top view)"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YiHe-US3.jpg?VersionId=lQDKTgO9JqvfP.uH7bVAxMX8nh0imb_f",
+    "Caption": "“Brand: easymake” and “Model: HC030-3” are printed on a label on the bottom rail of the product"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Amazon.com from March 2026 through July 2026 for about $60.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Yihebaozhuangsheji(shenzhen)youxiangongsi (Shenzhen Yi He Packaging Design Co., Ltd.) dba YiHe-US, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled bed rails violate the mandatory standard for adult portable bed rails because users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation. In addition, the bed rails do not bear the required hazard warning labels.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled adult portable bed rails immediately and contact YiHe-US for a full refund. Consumers will be asked to cut the black safety strap in half, write “RECALLED” on the upper portion of the bed rail with a permanent marker and email a photo of the marked bed rail to FWproductrecall@163.com. Consumers should then dispose of the destroyed product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

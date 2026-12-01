@@ -1,0 +1,76 @@
+{
+ "record": {
+  "RecallID": 11073,
+  "RecallNumber": "27103",
+  "RecallDate": "2026-11-25T00:00:00",
+  "Description": "This recall includes Justforjoyful Refrigerator Magnets with 24 pieces, model JJ0212. The rubber magnets are available in various colors and depict farm animals, farm-related figures and farm children. The model number JJ0212 is printed on the outer polybag packaging. Each magnet features a fully magnetic backing.",
+  "URL": "https://cpsc.gov/Recalls/2027/Justforjoyful-Recalls-Farm-Animals-Refrigerator-Magnets-Due-to-Risk-of-Serious-Injury-from-Lead-and-Phthalate-Exposure-Violate-Federal-Lead-Content-and-Phthalates-Bans",
+  "Title": "Justforjoyful Recalls Farm Animals Refrigerator Magnets Due to Risk of Serious Injury from Lead and Phthalate Exposure; Violate Federal Lead Content and Phthalates Bans",
+  "ConsumerContact": "Justforjoyful by email at JustforJoyful@outlook.com",
+  "LastPublishDate": "2026-11-25T00:00:00",
+  "Products": [
+   {
+    "Name": "Justforjoyful Farm Animals Refrigerator Magnets",
+    "Description": "",
+    "Model": "",
+    "Type": "Magnets",
+    "CategoryID": "2035",
+    "NumberOfUnits": "About 1,300"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Justforjoyful1.jpg?VersionId=BvRrSNB8VSRu0XyXwK1ousTsp.oAlgjy",
+    "Caption": "Recalled Justforjoyful Refrigerator Magnets-Full assortment of farm‑animal themed magnet designs"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Justforjoyful2.png?VersionId=8bo3t_envbUGUkoGJt5DT27Hq7dngC.o",
+    "Caption": "Recalled Justforjoyful Refrigerator Magnets-product view of farm-animal themed refrigerator magnets with model JJ0212"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from September 2024 through July 2025 for about $17.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Shenzhen Jijia Trading Co., Ltd., dba Justforjoyful, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The refrigerator magnets contain levels of lead that exceed the federal lead content ban and levels of phthalates that exceed the federal phthalates ban. Lead and phthalates are toxic if ingested by young children and can cause adverse health issues.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled Refrigerator Magnets immediately and contact Justforjoyful for refund. Consumers will be asked to send photos of the refrigerator magnets in a sealed bag marked “RECALLED” to JustforJoyful@outlook.com and then dispose of the magnets in accordance with their local waste disposal requirements."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

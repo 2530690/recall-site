@@ -1,0 +1,82 @@
+{
+ "record": {
+  "RecallID": 11078,
+  "RecallNumber": "27104",
+  "RecallDate": "2026-11-25T00:00:00",
+  "Description": "This recall involves HOMEAL-branded adult portable bed rails. The gray or black steel bed rails measure about 40 inches tall by 12 inches wide and have rounded gray foam rubber handle grips and a black fabric pouch. “Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the bed rail’s fabric pouch.",
+  "URL": "https://cpsc.gov/Recalls/2027/HOMEAL-US-Recalls-Portable-Bed-Rails-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Asphyxiation-Violate-Mandatory-Standard-for-Adult-Portable-Bed-Rails",
+  "Title": "HOMEAL US Recalls Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails",
+  "ConsumerContact": "HOMEAL US by email at Homealrecall@outlook.com",
+  "LastPublishDate": "2026-11-25T00:00:00",
+  "Products": [
+   {
+    "Name": "HOMEAL Adult Portable Bed Rails",
+    "Description": "",
+    "Model": "",
+    "Type": "Adult Bed Rails",
+    "CategoryID": "1791",
+    "NumberOfUnits": "About 3,897"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/HOMEAL1.png?VersionId=NuqedE6mee_d1wQ70eZZbIUgnnnnBSYD",
+    "Caption": "Recalled HOMEAL Adult Portable Bed Rail"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/HOMEAL2.png?VersionId=nXKh3yoXBfNdb1WcR9ytMiuLha.AXt7v",
+    "Caption": "“Model 317” and “Batch No. BG-202501129-001” are printed on labels located on the fabric pouch of the recalled HOMEAL bed rails."
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "Foshan Yuekangkanghu Equipment Co., Ltd., of China",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from December 2025 through October 2026 for about $48.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Shenzhen Yiying Industrial Co., Ltd., dba HOMEAL US, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled bed rails violate the mandatory standard for adult portable bed rails because when the bed rails are attached to a bed, users can become entrapped within the bed rail or between the bed rail and the side of the mattress, posing a serious entrapment hazard and risk of death by asphyxiation.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the bed rails immediately and contact HOMEAL US for a full refund. Consumers will be asked to cut the black storage bag and straps and to cut the foam padding on the bed rails, write “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to Homealrecall@outlook.com. Consumers should then dispose of the recalled product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

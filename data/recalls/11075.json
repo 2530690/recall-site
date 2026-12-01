@@ -1,0 +1,93 @@
+{
+ "record": {
+  "RecallID": 11075,
+  "RecallNumber": "27101",
+  "RecallDate": "2026-11-25T00:00:00",
+  "Description": "This recall involves Yatorp Youth All-Terrain Vehicles (ATVs), models MXMOTO MX49-A2 and MXRACING MX49-A1. The youth ATVs come in red and blue colors and have either “MXMOTO” and “MX49” or “MXRACING” and “MX49-A1” decals on the ATV’s main body. The ATVs have an identification plate with the model numbers “MX49-A2” or “MX49-A1” under the front fender attached to the frame.  The recalled ATVs were sold with safety gear including chest protector, elbow pads, and knee pads.",
+  "URL": "https://cpsc.gov/Recalls/2027/YALE-Direct-Recalls-YATORP-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+  "Title": "YALE-Direct Recalls YATORP Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+  "ConsumerContact": "YALE-Direct email at yaletech2021@outlook.com or https://wqqkqa-dk.myshopify.com/ and click “CPSC RECALL” at the top of the page for more information.",
+  "LastPublishDate": "2026-11-25T00:00:00",
+  "Products": [
+   {
+    "Name": "YATORP MXMOTO and MXRACING Youth All-Terrain Vehicles (ATVs)",
+    "Description": "",
+    "Model": "",
+    "Type": "All Terrain Vehicles (ATVs)",
+    "CategoryID": "1817",
+    "NumberOfUnits": "About 162"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YALE-Direct1.png?VersionId=DsA0x.KKPaMiyWmjl.xJqrlH_Y3enCo1",
+    "Caption": "Recalled YATORP MXMOTO Youth ATV sold with safety gear, Model MX49-A2 (red)"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YALE-Direct2.jpg?VersionId=uwfiZXaAgc5JJnzKnFr4WAyG6MWUn41u",
+    "Caption": "Recalled YATORP MXMOTO Youth ATV sold with safety gear, Model MX49-A2 (blue)"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YALE-Direct3.jpg?VersionId=uQ7XgxhFqOHjiQET5DnpigQE02cMyNDj",
+    "Caption": "https://cpsc.gov/s3fs-public/YALE-Direct3.jpg?VersionId=uQ7XgxhFqOHjiQET5DnpigQE02cMyNDj"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YALE-Direct4.png?VersionId=Ci_1l6Xtbsh7bmkaznuXI8g00ZIu2zTw",
+    "Caption": "Recalled YATORP MXRACING Youth ATV sold with safety gear, Model MX49-A1 (blue)"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YALE-Direct5.png?VersionId=65QBneBtCrjdX0cn4iIKaVTtvBqloqmo",
+    "Caption": "Recalled YATORP MXMOTO Youth ATV Identification Plate, Model MX49-A2"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/YALE-Direct6.png?VersionId=jk481IzjMZm4QQYlLULLJIbyX8vCm8Sr",
+    "Caption": "Recalled YATORP MXRACING Youth ATV Identification Plate, Model MX49-A1"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from March 2026 through July 2026 for about $611.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Shenzhen Yale Innovation Technology Co., Ltd., doing business as YALE-Direct, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension and maximum speed requirements for ATVs intended for children ages six and older, posing a high-speed crash hazard. Additionally, the youth ATVs are missing safety reflectors, reducing visibility of the youth ATVs to other vehicles, posing a deadly crash hazard.  \n\nThe youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, including free rider training, dissemination of safety information, age recommendations and other safety measures.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled youth ATVs immediately and contact YALE-Direct for a full refund. Consumers will be asked to go to https://wqqkqa-dk.myshopify.com/pages/cpsc-recall or contact yaletech2021@outlook.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up from consumers’ homes and transportation to a designated destruction facility."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

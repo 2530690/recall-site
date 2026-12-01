@@ -81,5 +81,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Magnetopia has recalled roughly 7,600 Magnetic Building Cubes and Blocks because internal high-powered magnets can loosen if the toys break. If a child swallows these magnets, they can stick to each other inside the digestive system. This can lead to serious internal injuries such as blocked or torn intestines, blood poisoning, or death.",
+  "next_steps": "Immediately stop using the recalled magnetic cubes. Contact Magnetopia to get a pre-paid shipping label so you can return the product and receive a full refund.",
+  "model": "gemini-3.8-flash"
+ }
 }

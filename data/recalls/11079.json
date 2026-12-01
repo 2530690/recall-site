@@ -1,0 +1,77 @@
+{
+ "record": {
+  "RecallID": 11079,
+  "RecallNumber": "27107",
+  "RecallDate": "2026-11-25T00:00:00",
+  "Description": "This recall involves all 2026 Zero XB and XE electric off-road motorcycles. The compact dirt bikes were sold in white and black and have a rechargeable lithium-ion battery. “Zero” and the model are printed on the motorcycles’ frame.",
+  "URL": "https://cpsc.gov/Recalls/2027/Zero-Motorcycles-Recalls-Zero-Off-Road-Motorcycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard",
+  "Title": "Zero Motorcycles Recalls Zero Off-Road Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+  "ConsumerContact": "Zero Motorcycles toll-free at 888-786-9376 from 9 a.m. to 5 p.m. PT Monday through Friday, email at support@zeromotorcycles.com, or online at https://zeromotorcycles.com/recall-information or https://zeromotorcycles.com, click on “Owners” at bottom of the page and then on “Recall & Service Campaigns” at the bottom of the Owners page, for more information.",
+  "LastPublishDate": "2026-11-25T00:00:00",
+  "Products": [
+   {
+    "Name": "Zero XB and XE Electric Off-Road Motorcycles",
+    "Description": "",
+    "Model": "",
+    "Type": "Motorcycles/Dirt Bikes (Off-Road) & Accessories",
+    "CategoryID": "2049",
+    "NumberOfUnits": "About 2,371"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Zero1.png?VersionId=gpEO0KuGHFR31pOF3ZE_eidJimMR4U64",
+    "Caption": "Recalled 2026 Zero XB Electric Off-Road Motorcycle"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Zero2.png?VersionId=an0TYJePsk3n7U2p6U3B5p7DfDwPeG36",
+    "Caption": "Recalled 2026 Zero XE Electric Off-Road Motorcycle"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Zero Motorcycles has received four reports of the motorcycle’s cruise control unexpectedly increasing the dirt bike’s power. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nZero Motorcycles dealers nationwide and online at zeromotorcycles.com from April 2025 through October 2026 for between $4,400 and $6,000.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Zero Motorcycles, Inc., of Scotts Valley, California",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled motorcycles’ cruise control can malfunction and cause power to increase, posing a risk of serious injury or death from a crash hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ "ai": null
+}

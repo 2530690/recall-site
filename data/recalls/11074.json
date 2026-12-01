@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11074,
+  "RecallNumber": "27109",
+  "RecallDate": "2026-11-25T00:00:00",
+  "Description": "This recall involves the Steadfast Haven CO and natural gas detectors models KH158 and GC03. The detectors are 4-in-1 plug in CO and natural gas detectors. The KH158 model is rounded at the top and bottom and has a matte gray or a white plastic housing with a glossy black digital display in front. The Steadfast logo is printed on the front of units with gray housing. The GC03 model is rectangular, with a black housing and a glossy black digital display in front. The model number is located on the white label on the back (plug side).",
+  "URL": "https://cpsc.gov/Recalls/2027/Zenara-Recalls-4-in-1-Plug-in-Steadfast-Haven-Carbon-Monoxide-CO-and-Natural-Gas-Detectors-Due-to-Risk-of-Serious-Injury-or-Death-from-Failure-to-Alert-Consumers-to-Hazardous-Levels-of-Gas-and-CO",
+  "Title": "Zenara Recalls 4-in-1 Plug in Steadfast Haven Carbon Monoxide (CO) and Natural Gas Detectors Due to Risk of Serious Injury or Death from Failure to Alert Consumers to Hazardous Levels of Gas and CO",
+  "ConsumerContact": "Email at recall@truststeadfast.comor online at www.truststeadfast.com/pages/recall or at www.truststeadfast.com and click on “Product Recalls” at the top for more information.",
+  "LastPublishDate": "2026-11-25T00:00:00",
+  "Products": [
+   {
+    "Name": "4-in-1 Plug in Steadfast Haven CO and natural gas detectors",
+    "Description": "",
+    "Model": "",
+    "Type": "Gas Leak Detector Fluid",
+    "CategoryID": "1968",
+    "NumberOfUnits": "About 210,410"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Zenara1.gif?VersionId=zbl.0YBNTdCgxlKt2qk3f3vjhQjY1HW5",
+    "Caption": "Recalled Steadfast Haven detector model KH158 in grey"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Zenara2.gif?VersionId=7iDx5coS0pucZ_A0JfmjkHuT4NYa5w6p",
+    "Caption": "Recalled Steadfast Haven detector model KH158 in white"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Zenara3.gif?VersionId=QLhGxLsE.sUSHOvWAIkxh2buWV2K0DLM",
+    "Caption": "Recalled Steadfast Haven detector model GC03"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Zenara4.gif?VersionId=FbpTwgW5rf79XOhUyLym1OBMkYuQc9wP",
+    "Caption": "Label on back side of Steadfast Haven detector model GC03"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "The firm has received one report of the detector failing to alarm in the presence of carbon monoxide leak. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\ntruststeadfast.com from February 2026 through September 2026 for between $48 and $70.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Zenara Commerce LLC, of Sheridan, Wyoming",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The detectors can fail to alert consumers to the presence of hazardous levels of CO posing a risk of serious injury or death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should contact Zenara immediately for a free replacement and continue to use the recalled detectors until they install the replacement. Consumers will be asked to register at www.truststeadfast.com/pages/recall, write in permanent marker the word “RECALLED” and their initials on the product and upload a photograph of the marked product to the registration page. Once registration is confirmed, consumers should dispose of the product in their household trash."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": null
+}
