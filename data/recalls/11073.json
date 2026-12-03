@@ -72,5 +72,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Justforjoyful has recalled its 24-piece Farm Animals Refrigerator Magnets, model JJ0212, because they contain levels of lead and phthalates that violate federal safety limits. These chemicals are toxic to young children if swallowed and can lead to adverse health effects.",
+  "next_steps": "Stop using the recalled magnets immediately and email JustforJoyful@outlook.com to request a refund. Consumers must submit a photo of the magnets in a sealed bag marked \"RECALLED\" and then throw them away according to local waste disposal rules.",
+  "model": "gemini-3.8-flash"
+ }
 }
