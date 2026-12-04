@@ -1,0 +1,76 @@
+{
+ "record": {
+  "RecallID": 11083,
+  "RecallNumber": "27113",
+  "RecallDate": "2026-12-03T00:00:00",
+  "Description": "This recall involves Sonew One Step Hair Dryer and Styler, model number XR-8801. The hair dryers are black hot air dryer paddle brushes with pink brush bristles. There are three heat settings on the hair dryers. XRUI and the model name XR-8801 are printed on the top of the product packaging.",
+  "URL": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+  "Title": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+  "ConsumerContact": "Yucenan by email at SonewRecall@outlook.com.",
+  "LastPublishDate": "2026-12-03T00:00:00",
+  "Products": [
+   {
+    "Name": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
+    "Description": "",
+    "Model": "",
+    "Type": "Hair Dryers",
+    "CategoryID": "1982",
+    "NumberOfUnits": "About 1,000"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Sonew1.png?VersionId=OIoPDobwhGCBiVriz_Eq6tAh28vv16Vt",
+    "Caption": "Recalled Sonew Hair Dryer and Styler"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Sonew2.png?VersionId=EKbqoTjtw0tiBvtHKSJz56uaOQHynKB0",
+    "Caption": "Recalled Sonew Hairdryer Packaging"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from September 2026 to October 2026 for about $30.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Wuhan Youchen'an Network Technology Co., Ltd. dba Yucenan, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled hair dryer brushes are in violation of federal regulations for hair dryers as they lack an integrated immersion protection device, which presents a substantial product hazard to consumers and the risk of death or serious injury from electrocution or shock if the hair dryers fall into water while plugged in.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should unplug and stop using the recalled hair dryers immediately and contact Yucenan to receive a full refund. Consumers will be asked to cut the power cord and provide a photo of the destroyed product to SonewRecall@outlook.com."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11085,
+  "RecallNumber": "27102",
+  "RecallDate": "2026-12-03T00:00:00",
+  "Description": "This recall involves 509 branded Youth Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Black Camouflage, Black Legacy (Black), Black/Red, Emerald (Teal/Black), Legacy (Black/White), Sharkskin (Blue/Red), Speedsta Coral (Black/Teal/Coral), and Teal Maroon. The 509 logo and “FIVE O NINE” are printed on the 509 helmets.  \n\nThis recall also involves 509 for Polaris Youth branded Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Gray, Black/Red, and Black. The 509 logo and “Polaris” are printed on the 509 for Polaris helmets.",
+  "URL": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+  "Title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
+  "ConsumerContact": "509 toll-free at 877-743-3509 from 10 a.m. to 6 p.m. CT Monday through Friday, email at support@ride509.com or online at https://ride509.com/pages/recalls or  www.ride509.com and click on “Safety Recalls” under the “Support” column at the bottom of the page for more information.  \n\nPolaris toll-free at 800-765-2747 from 7 a.m. to 8 p.m. CT Monday through Friday and 10 a.m. to 2 p.m. CT Saturday or online at www.polaris.com and click on “Product Safety News” located under the “Safety” column at the bottom of the page. Consumers can also contact Polaris’ owner connections team at Owner.Connections@polaris.com or via an online forum accessible at https://www.polaris.com/en-us/off-road/owner-resources/help-center/email.",
+  "LastPublishDate": "2026-12-03T00:00:00",
+  "Products": [
+   {
+    "Name": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+    "Description": "",
+    "Model": "",
+    "Type": "Headgear or Helmets",
+    "CategoryID": "1342",
+    "NumberOfUnits": "About 8,680 (In addition, 1,800 units sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/509-youth-tactical-20-helmets-and-509-polaris-youth-tactical-20-helmets-recalled-due"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Teton1.png?VersionId=9hZWflUGKah0yV2V3OmnKGR0GKSuPlcS",
+    "Caption": "Recalled 509 Youth Tactical 2.0 Helmets"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Teton2.png?VersionId=oLt322EsRydShbOsspyaiB2Kp0kiIP.N",
+    "Caption": "Recalled 509 for Polaris Youth Tactical 2.0 Helmets"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nRide509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Teton Outfitters LLC, dba 509, a Polaris subsidiary, of Rigby, Idaho",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the “509” branded Youth Tactical 2.0 helmet immediately and contact 509 for instructions on how to determine if their helmet is included in the recall, and how to participate in the recall. Consumers will receive their choice of a refund (if purchased online) or a credit to be used on 509’s website.   \n\nConsumers should stop using the “509 for Polaris” branded Youth Tactical 2.0 helmet immediately and contact Polaris for instructions on how to determine if their helmet is included in the recall, and how to participate in the recall. Consumers will receive a credit to use at a Polaris dealership or on the Polaris website or a replacement helmet. \n\nAll recalled helmets should be discarded in the local household trash following the online destruction procedures. Consumers will be required to provide three photos of the destroyed helmet."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   },
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": null
+}

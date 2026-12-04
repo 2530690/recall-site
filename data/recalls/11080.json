@@ -1,0 +1,77 @@
+{
+ "record": {
+  "RecallID": 11080,
+  "RecallNumber": "27116",
+  "RecallDate": "2026-12-03T00:00:00",
+  "Description": "This recall involves AnkerWork S500 Portable Conference Speakers. The portable conference speakers have a rounded, low-profile design, featuring a black upper surface with a speaker grille, metallic-silver side housing, and four front control buttons. Each unit bears a unique serial number (\"SN\"), and the Model number A3305 printed on the back of the product. Only products with model number A3305 are included in this recall. ",
+  "URL": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
+  "Title": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
+  "ConsumerContact": "Fantasia Trading at 800-988-7973 from 9 a.m. to 6 p.m. ET Monday through Friday, email at support@soundcore.com  or online at https://www.soundcore.com/recall3305 or www.soundcore.com and click on “A3305 Conference Speaker Recall” for more information.",
+  "LastPublishDate": "2026-12-03T00:00:00",
+  "Products": [
+   {
+    "Name": "AnkerWork S500 Portable Conference Speakers",
+    "Description": "",
+    "Model": "",
+    "Type": "Speakers",
+    "CategoryID": "2141",
+    "NumberOfUnits": "About 14,000"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Fantasia1.png?VersionId=_eXKNOZTWNyf9B26hf5ldf15Y2fTrfqy",
+    "Caption": "Recalled AnkerWork Portable Conference Speakers"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Fantasia2.jpg?VersionId=1LMFZ0UJQwHYECmAo1Rz.0ltWooHv.vR",
+    "Caption": "Recalled AnkerWork S500 Portable Conference Speakers (model name and serial number location)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "The firm has received 14 reports of the speakers overheating. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nOnline at Amazon.com, walmart.com, ebay.com, as well as through a limited number of smaller third-party distributors and retailers from December 2022 through August 2024 for about $220.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Fantasia Trading LLC, of Ontario, Canada",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled speakers’ lithium-ion battery can overheat, posing risk of serious injury or death from fire hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled AnkerWork S500 Portable Conference Speakers immediately and contact Fantasia Trading to receive a full cash refund of the original purchase price via PayPal.  Consumers may alternatively receive a gift card in the amount of $249.99, approximately $30 more than the original purchase price, that can be used for the purchase of any Anker, Soundcore or Eufy products. Consumers will need to submit a photo of their recalled speaker showing the model number, serial number and the word “Recalled” written on the speaker in permanent marker.  Consumers will be asked to dispose of the speaker in accordance with applicable laws and regulations before receiving a refund or gift card.   \n \nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

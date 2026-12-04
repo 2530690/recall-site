@@ -1,0 +1,81 @@
+{
+ "record": {
+  "RecallID": 11084,
+  "RecallNumber": "27117",
+  "RecallDate": "2026-12-03T00:00:00",
+  "Description": "This recall involves MAXX STEP Double and Triple Climbing Stick Aiders. The products are tree ladders that come with two or three step plates connected by a support rope. The double step plates are Model 1352 and the triple step plates are Model 1353.  The model numbers can be found on the packaging. “MAXX STEP AIDER” is printed on the front of each step, and the serial number is engraved on the underside. The first four digits of the serial number indicate the month and year of production. For example, 0726-00530, “0726” indicates July 2026. All MAXX STEP aiders with serial numbers whose first four digits end in “26” are included in the recall.",
+  "URL": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+  "Title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+  "ConsumerContact": "Hunt Arsenal at 800-202-8851 from 8:30 a.m. to 5:00 p.m. ET Monday through Friday or email at orders@huntarsenal.com or online at https://www.huntarsenal.com/pages/recall or visit www.huntarsenal.com and click on “Recalls” for more information.",
+  "LastPublishDate": "2026-12-03T00:00:00",
+  "Products": [
+   {
+    "Name": "MAXX STEP Double and Triple Climbing Stick Aiders",
+    "Description": "",
+    "Model": "",
+    "Type": "Climbing Equipment",
+    "CategoryID": "1885",
+    "NumberOfUnits": "About 8,280"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Hunt1.png?VersionId=ifizmA7yT2J9dogO0pT.1U.FSYDgeonN",
+    "Caption": "Recalled MAXX STEP Double Climbing Stick Aider"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Hunt2.png?VersionId=cvsOBpBXjWfqTK4CvPN6iXgqn06Lks.R",
+    "Caption": "Recalled MAXX STEP Triple Climbing Stick Aider"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Hunt3.png?VersionId=6OA_p1RnUyDaS9sjrDvzU27s0ZxSW44H",
+    "Caption": "The serial number is engraved on the underside. The first four digits indicate the month and year of production. For example, in serial number 0726-00530, “0726” indicates July 2026. All MAXX STEP aiders with serial numbers whose first four digits end in “26” are included in the recall."
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "The firm has received 23 reports of the rope breaking or pulling apart, including one consumer fell and received stitches on their right leg and sustained bruising to the left leg."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nScheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Hunt Arsenal, LLC, of Frankenmuth, Michigan",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled double and triple climbing stick aiders immediately and register at https://www.huntarsenal.com/pages/recall for a free repair kit. The kit consists of a pre-assembled 3.5 mm rope, written instructions and a video to demonstrate the installation, free of charge. Consumers will be asked to upload a photograph of their aider and of the cut recalled ropes on the firm’s website. After installing the replacement ropes, consumers should throw the recalled ropes away in their household trash."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ "ai": null
+}

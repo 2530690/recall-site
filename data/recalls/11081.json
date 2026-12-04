@@ -1,0 +1,73 @@
+{
+ "record": {
+  "RecallID": 11081,
+  "RecallNumber": "27112",
+  "RecallDate": "2026-12-03T00:00:00",
+  "Description": "This recall involves Harppa branded 4-in-1 convertible high chairs (Model BHC001). They were sold in green, pink and gray and have a matching plastic seat frame, metal legs, a tray, cushioned seat insert and a footrest. The high chair converts into a toddler arm chair, baby dining chair, and baby rocking chair. ",
+  "URL": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+  "Title": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs",
+  "ConsumerContact": "Harppa toll-free at 844-796-8168 10 a.m. to 7 p.m. ET Monday through Friday, email at recall@harppababy.com, or online at https://harppababy.com/pages/2025-harppa-high-chair-model-bhc001-voluntary-recall and click “Recall” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-03T00:00:00",
+  "Products": [
+   {
+    "Name": "Harppa 4-in-1 Convertible High Chairs",
+    "Description": "",
+    "Model": "",
+    "Type": "High Chairs",
+    "CategoryID": "1996",
+    "NumberOfUnits": "About 13,299 (Harppa previously recalled 4,300 5-in-1 convertible high chairs)"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Harppa1.png?VersionId=rYB_qFwKzhT9O95nyifRhN.iH72vRxy7",
+    "Caption": "Recalled Harppa 4-in-1 Convertible High Chair"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from November 2023 through March 2025 for between $67 and $110.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Shanghaiyizhenwenhuayishuyouxiangongsi dba Harppa, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The high chairs pose a risk of serious injury or death to children because they violate the mandatory standard for high chairs. Specifically, the high chairs were sold without the required attached restraint system, posing a serious risk of falls to children. In addition, a child’s head can become trapped in the opening created between the seat and the tray, posing a deadly entrapment hazard",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the high chairs immediately and contact Harppa for a replacement high chair. Consumers should email recall@harppababy.com and provide the order number, order date, or photo of the tracking label located on the seatback. Upon verification of the recalled product, Harppa will plan for the replacement high chair to be delivered to the consumer. To destroy the recalled high chair, consumers should disassemble the high chair, cut the restraints and seat cover, and email photos of the disassembled and destroyed parts. Consumers must provide proof that the recalled product has been destroyed."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": null
+}

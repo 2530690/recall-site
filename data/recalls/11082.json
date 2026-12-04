@@ -1,0 +1,89 @@
+{
+ "record": {
+  "RecallID": 11082,
+  "RecallNumber": "27115",
+  "RecallDate": "2026-12-03T00:00:00",
+  "Description": "This recall involves LeMieux Junior Vector Balance Stirrups. The stirrups are made of aluminum and feature a hinged release arm on the outer side that is designed to open in the event of some falls. The recalled stirrups were sold in one junior size and in aluminum (gray), black, and rose gold colors. ",
+  "URL": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "Title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
+  "ConsumerContact": "LeMieux toll-free at 855-731-1978 from 8:30 a.m. to 5:30 p.m. ET Monday through Friday, email at productrecall@lemieux.com, or online at https://www.lemieux.com/us/product-recall or www.lemieux.com/us/ and click on “Product Recall” at the bottom of the page for more information. ",
+  "LastPublishDate": "2026-12-03T00:00:00",
+  "Products": [
+   {
+    "Name": "LeMieux Junior Vector Balance Stirrups",
+    "Description": "",
+    "Model": "",
+    "Type": "Horseback Riding Accessories",
+    "CategoryID": "2001",
+    "NumberOfUnits": "752"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/lemieux-junior-vector-balance-stirrup-recalled-due-injury-hazard"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/LeMieux1.jpg?VersionId=ELobkAyEqY683qUASMEyMsUv8f39UTAJ",
+    "Caption": "Recalled LeMieux Junior Vector Balance Stirrup in Aluminum (gray)"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/LeMieux2.gif?VersionId=a9dDw6JqHcwwpI9CYaAOw3QEQ3THcL87",
+    "Caption": "Recalled LeMieux Junior Vector Balance Stirrup in Black"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/LeMieux3.gif?VersionId=LC3OPzfQO2GcNiXO4nawo8IAE5xBc1Nu",
+    "Caption": "Recalled LeMieux Junior Vector Balance Stirrup in Rose Gold"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "LeMieux has received 13 reports of the junior stirrups not releasing the rider’s foot during a fall, and of the foot remaining caught after the release arm opened. In some cases, the rider was pulled along by the horse, the rider’s boot was caught or damaged, or the foot was difficult to free. Reported injuries include bruising, scrapes, soft tissue injuries, wrist and hip pain, and ankle swelling."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nEquestrian retailers nationwide and at lemieux.com from February 2025 through November 2026 for about $240.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "LeMieux, of the United Kingdom",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled junior stirrups can fail to release a rider’s foot during a fall. The upstand that supports the release arm, combined with the size of the foot opening, can stop the foot from coming free, even after the release arm opens, posing a risk of serious injury from fall hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled stirrups immediately and contact LeMieux for a full refund or a LeMieux gift voucher at lemieux.com. Consumers will be asked to register at https://www.lemieux.com/us/product-recall to choose the refund method and receive a prepaid shipping label to return the recalled stirrups to LeMieux."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "LeMieux has recalled its Junior Vector Balance Stirrups, which were sold in black, rose gold, and aluminum gray. The stirrups can fail to let go of a rider's foot during a fall, keeping the boot trapped even if the breakaway arm opens. This failure creates a serious fall hazard that can lead to riders being dragged and hurt.",
+  "next_steps": "Consumers should stop using these stirrups right away. Visit https://www.lemieux.com/us/product-recall to register, get a prepaid shipping label to return the product, and select either a full refund or a LeMieux gift voucher.",
+  "model": "gemini-3.8-flash"
+ }
+}
