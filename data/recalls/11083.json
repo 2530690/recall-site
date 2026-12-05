@@ -72,5 +72,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Yucenan has recalled about 1,000 Sonew One Step Hair Dryer and Styler brushes, model number XR-8801. These devices break federal safety rules because they do not have a built-in immersion protection device. If the plugged-in dryer falls into water, it creates a dangerous risk of severe shock or electrocution.",
+  "next_steps": "Stop using and unplug the hair dryer right away. To receive a full refund, cut the power cord and email a photo of the destroyed item to Yucenan at SonewRecall@outlook.com.",
+  "model": "gemini-3.8-flash"
+ }
 }

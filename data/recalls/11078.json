@@ -78,5 +78,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "HOMEAL US has recalled about 3,897 adult portable bed rails because they fail to meet mandatory safety standards. When attached to a bed, users can get trapped within the frame or wedged between the rail and the mattress, creating a severe risk of injury or death from suffocation.",
+  "next_steps": "Stop using the bed rails right away and reach out to HOMEAL US to claim a full refund. To qualify, cut the straps, black storage bag, and foam padding, write \"RECALLED\" on the upper and lower rails, send a photo of the marked product to Homealrecall@outlook.com, and then discard the bed rails.",
+  "model": "gemini-3.8-flash"
+ }
 }

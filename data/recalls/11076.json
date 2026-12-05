@@ -76,5 +76,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "YiHe-US has recalled Easymake adult portable bed rails, model HC030-3, because they fail to meet mandatory safety rules and are missing required hazard warning labels. People can get trapped within the rail or wedged between the rail and the mattress, creating a serious risk of entrapment and fatal suffocation.",
+  "next_steps": "Immediately stop using the recalled bed rails and email YiHe-US at FWproductrecall@163.com to request a full refund. To complete the process, cut the black safety strap in half, write \"RECALLED\" on the upper rail using a permanent marker, and email a photo of the destroyed product to the company. After sending the photo, discard the destroyed bed rail.",
+  "model": "gemini-3.8-flash"
+ }
 }

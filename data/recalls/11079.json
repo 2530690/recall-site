@@ -73,5 +73,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Zero Motorcycles has recalled all 2026 Zero XB and XE electric off-road motorcycles. The cruise control system on these dirt bikes can malfunction and cause an unexpected surge in power. This sudden acceleration poses a serious crash hazard that could result in severe injury or death.",
+  "next_steps": "Owners should immediately stop riding these motorcycles. Contact an authorized Zero Motorcycles dealer to schedule a free repair, where a qualified technician will update the cruise control operating firmware.",
+  "model": "gemini-3.8-flash"
+ }
 }
