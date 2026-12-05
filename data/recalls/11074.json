@@ -80,5 +80,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Zenara has recalled Steadfast Haven 4-in-1 plug-in carbon monoxide and natural gas detectors, specifically models KH158 and GC03. These devices can fail to sound an alert when dangerous levels of carbon monoxide build up. This failure exposes household members to the risk of severe injury or death.",
+  "next_steps": "Contact Zenara immediately to request a free replacement, and keep using your current detector until the new one arrives and is set up. You must register at www.truststeadfast.com/pages/recall, use permanent marker to write your initials and \"RECALLED\" on the unit, and upload a photo of the marked product. Once your registration is confirmed, throw the old detector away in your household trash.",
+  "model": "gemini-3.8-flash"
+ }
 }

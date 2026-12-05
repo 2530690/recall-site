@@ -89,5 +89,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "YALE-Direct has recalled YATORP youth all-terrain vehicles, specifically models MXMOTO MX49-A2 and MXRACING MX49-A1. The vehicles violate federal safety standards because they fail suspension rules, exceed maximum speeds for children six and older, and lack reflectors and an approved action plan, creating severe crash hazards that can cause serious injury or death.",
+  "next_steps": "Consumers should stop using the vehicles immediately and contact YALE-Direct to receive a full refund. To register and get instructions for free home pickup and transport to a destruction site, visit https://wqqkqa-dk.myshopify.com/pages/cpsc-recall or email yaletech2021@outlook.com.",
+  "model": "gemini-3.8-flash"
+ }
 }

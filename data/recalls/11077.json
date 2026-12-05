@@ -76,5 +76,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "YY Vertical has recalled its VerticalBase Hangboard Doorway Mount Holders because the expansion system can lose pressure over time. When this happens, the mount can detach from the doorframe during use, posing a risk of falling and serious injury or death.",
+  "next_steps": "Owners should immediately stop using the doorway mount. To resolve the issue, email yyvertical.mkp@gmail.com with your contact details, installation dimensions, and a photo of the installed unit to receive a free repair kit with replacement safety clamps. If the repair kit is not compatible with your setup, you will be provided a full refund.",
+  "model": "gemini-3.8-flash"
+ }
 }

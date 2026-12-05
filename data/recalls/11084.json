@@ -77,5 +77,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Hunt Arsenal has recalled around 8,280 MAXX STEP Double and Triple Climbing Stick Aiders because the support ropes can pull apart or snap during use. This failure creates a dangerous fall hazard that can result in serious injuries or death.",
+  "next_steps": "Immediately stop using the recalled aiders and sign up for a free repair kit at https://www.huntarsenal.com/pages/recall. You will need to upload photos of your aider and the cut recalled ropes to the website to receive your replacement. After setting up the new rope, throw the old cut ropes away in your regular household trash.",
+  "model": "gemini-3.8-flash"
+ }
 }

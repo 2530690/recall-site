@@ -80,5 +80,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Teton Outfitters has recalled certain 509 and 509 for Polaris Youth Tactical 2.0 helmets. The eye port gasket on these helmets contains levels of lead that violate the federal ban. Lead is toxic if young children ingest it and can cause serious health issues.",
+  "next_steps": "Owners should stop using the helmets immediately and contact 509 or Polaris to see if their helmet is affected and get instructions. Customers must safely destroy the helmet according to online directions, submit three photos as proof, and discard it in household trash. Depending on the model and purchase method, owners will receive a replacement helmet, a store or dealership credit, or a refund.",
+  "model": "gemini-3.8-flash"
+ }
 }
