@@ -69,5 +69,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Harppa has recalled its 4-in-1 Convertible High Chairs (Model BHC001) because they fail to meet mandatory safety standards. The chairs were sold without the required attached safety restraints, creating a dangerous fall hazard, and children can also suffer fatal head entrapment in the space between the seat and tray.",
+  "next_steps": "Immediately stop using the recalled high chair and contact Harppa at recall@harppababy.com to receive a replacement. Owners must submit their order details or a picture of the seatback tracking label, disassemble the chair, cut the seat cover and restraints, and email photos proving the product was destroyed.",
+  "model": "gemini-3.8-flash"
+ }
 }

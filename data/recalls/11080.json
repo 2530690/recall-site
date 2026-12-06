@@ -73,5 +73,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Fantasia Trading has recalled about 14,000 AnkerWork S500 Portable Conference Speakers with model number A3305. The lithium-ion battery inside can overheat, creating a fire hazard that puts users at risk of serious injury or death.",
+  "next_steps": "Stop using the speaker immediately and contact Fantasia Trading to choose between a full cash refund via PayPal or a $249.99 gift card for Anker, Soundcore, or Eufy products. You must provide a photo of your speaker showing its serial number, model number, and the word \"Recalled\" written on it in permanent marker, and you must dispose of the device according to local regulations.",
+  "model": "gemini-3.8-flash"
+ }
 }
