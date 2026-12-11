@@ -1,0 +1,56 @@
+{
+ "record": {
+  "RecallID": 11088,
+  "RecallNumber": "27133",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves the recalled “I Spy a Fly!” board books showing a green frog with orange netting on the front cover below the book title. The final page shows an image of a purple fly with four iridescent plastic wings. The recalled books were sold with ISBN: 9781836422594 or 9781836427131, which can be found below the barcode on the back cover of the book.",
+  "URL": "https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+  "Title": "Make Believe Ideas Recalls ‘I Spy a Fly!’ Board Books Due to Choking Hazard",
+  "ConsumerContact": "Make Believe Ideas at 888-919-3919 from 5:00 a.m. to 12:00 p.m. ET Monday through Friday or by voicemail, email at ispy@makebelieveideas.com, or online at https://www.makebelieveideas.co.uk/en-us/pages/i-spy-a-fly-product-recall, or www.makebelieveideas.com and click on “Product Recall” under “Help” at the top of the page.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/MakeBel1.png?VersionId=KgTfs.UfWzdN6zPDaOjDh.41m79HO_gO",
+    "Caption": "Front Cover of the Recalled “I Spy a Fly!” Board Book"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/MakeBel2.png?VersionId=MclROdwylZ0I5AfX.K4pwpUnMrfSXLeq",
+    "Caption": "Back Cover of the Recalled “I Spy a Fly!” Board Book showing the ISBN location"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/MakeBel3.jpg?VersionId=0IwguXZGK3TOEHEySuRbzgjBTmFwLiJw",
+    "Caption": "Last Page of the Recalled “I Spy a Fly!” Board Book Showing the Wings of the Fly"
+   }
+  ],
+  "Injuries": [],
+  "Manufacturers": [
+   {
+    "Name": "Make Believe Ideas Ltd., of United Kingdom",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nScholastic, I55 Fundraising, Marshalls, TJ Maxx, Literati, independent bookstores nationwide, and online at https://www.makebelieveideas.com and Amazon from October 2024 through July 2026 for about $9.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The fly’s wings on the last page of the recalled books can detach when pulled, posing a choking hazard to small children.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [],
+  "RemedyOptions": []
+ },
+ "ai": null
+}

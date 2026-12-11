@@ -1,0 +1,93 @@
+{
+ "record": {
+  "RecallID": 11087,
+  "RecallNumber": "27132",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves RockShox ZEB Ultimate, ZEB Ultimate Flight Attendant, ZEB Select+, and ZEB Select Bicycle Forks. The bicycle forks come in red or black. “RockShox” and “ZEB” are printed on the forks. To determine if your bicycle fork is included in this recall, enter the fork serial number in the look-up tool at https://www.sram.com/en/dealer-locator. Only forks with serial number ranging between 07T6 to 42T6 are part of this recall. The serial number is located on the back of the fork crown.",
+  "URL": "https://cpsc.gov/Recalls/2027/SRAM-Recalls-RockShox-ZEB-Bicycle-Forks-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-and-Fall-Hazards",
+  "Title": "SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards",
+  "ConsumerContact": "SRAM toll-free at 800-346-2928 from 11 a.m. to 6 p.m. ET Monday through Friday, or online at https://www.sram.com/en/service/recalls or https://www.sram.com and click on “Recalls” at the bottom of the page for more information.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards",
+    "Description": "",
+    "Model": "",
+    "Type": "Bicycles & Accessories",
+    "CategoryID": "1850",
+    "NumberOfUnits": "About 3,295 (In addition, about 821 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/rockshox-zeb-forks-recalled-due-fall-hazard"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SRAM1.png?VersionId=T_CKFnk7wFHw5MLAvTBU79xWnhd6jmG0",
+    "Caption": "Recalled RockShox ZEB Ultimate"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SRAM2.png?VersionId=r9IRFtDseCxGy9FKIWFjiwKniMSr6HEN",
+    "Caption": "Recalled RockShox ZEB Ultimate Flight Attendant"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SRAM3.png?VersionId=2273UyJREUEdxKF6HbEobOwUQ.x45Zmc",
+    "Caption": "Recalled RockShox ZEB Select+"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SRAM4.png?VersionId=nuiO9n_.WfdxPxcCkth.rM_N8yuuigel",
+    "Caption": "Recalled RockShox ZEB Select"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SRAM5.gif?VersionId=8N3rVyUeh6o027N2oMfDo.AMXX9falxt",
+    "Caption": "Recalled Serial Number Located on the Back of the Fork Crown"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nIndependent bicycle dealers selling finished bicycles and aftermarket service parts from March 2026 through October 2026 for between $713 and $1,279.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "SRAM, LLC of Chicago, Illinois",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "Taiwan"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled bicycle forks can lose air pressure, causing a rider to lose control, posing a risk of serious injury or death from crash and fall hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using any bicycle with the recalled fork immediately and bring it to a SRAM dealer for a free repair. Consumers can locate their nearest dealer at https://www.sram.com/en/dealer-locator and can check their serial number at https://www.sram.com/en/dealer-locator. The fork’s serial number ranges between 07T6 to 42T6 and is located on the back of the fork crown."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ "ai": null
+}

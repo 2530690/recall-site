@@ -1,0 +1,85 @@
+{
+ "record": {
+  "RecallID": 11086,
+  "RecallNumber": "27124",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves Magnetic Sensory Fidget Ball Sets. The sets come with a black zippered carrying case and include eight silicone balls in various shades of purple with six different textures. Each ball is approximately 2.2cm (0.87 in) in diameter. SKU number sl25061271077778764 is printed on the product packaging.",
+  "URL": "https://cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "Title": "SHEIN Distribution Corporation Recalls Magnetic Balls Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+  "ConsumerContact": "SHEIN toll-free at 833-853-8668 from 9 a.m. to 6 p.m. PT Monday through Friday, by email at uscsteam@shein.com, or online at https://us.shein.com/product-recalls/list or https://us.shein.com and click on “Product Recalls” at the bottom of the page for more information.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Magnetic Sensory Fidget Ball Sets",
+    "Description": "",
+    "Model": "",
+    "Type": "Magnets",
+    "CategoryID": "2035",
+    "NumberOfUnits": "About 6,979"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SheinMagneticBalls1.png?VersionId=Z0ByLX4QF8VoKZ3I2TWDgjAC_6pc7W3Q",
+    "Caption": "Recalled Magnetic Sensory Fidget Ball Set"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SheinMagneticBalls2.png?VersionId=km_PwVG6fynXMYZfdNAa8XF2Xg5LcONt",
+    "Caption": "The Recalled Magnetic Sensory Fidget Balls have six different textures"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/SheinMagneticBalls3.png?VersionId=AFQ6pFx3ciEzRs6XVzLUYkGR24gIilnM",
+    "Caption": "Number sl25061271077778764 is printed on the product packaging."
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nUS.Shein.com from January 2026 through July 2026 for between about $4 and $10.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "SHEIN Distribution Corporation, of Los Angeles, California",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The sensory ball sets violate the mandatory standard for toys because they are high-powered magnets, posing a deadly ingestion hazard to children. When high-powered magnets are swallowed, the ingested magnets can attract each other or other metal objects and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the sensory ball sets immediately, take them away from children and contact SHEIN for a full refund. Consumers will be asked to confirm they disposed of the recalled toys to receive a refund."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "SHEIN is recalling about 6,979 Magnetic Sensory Fidget Ball Sets because they contain high-powered magnets that fail to meet mandatory toy safety standards. If a child swallows these magnets, they can link together inside the digestive system, leading to dangerous hazards such as blocked or twisted intestines, internal tearing, blood poisoning, and death.",
+  "next_steps": "Immediately take these sensory ball sets away from children, stop using them, and reach out to SHEIN to receive a full refund. You will be asked to confirm that you have disposed of the recalled product to get your refund.",
+  "model": "gemini-3.8-flash"
+ }
+}
