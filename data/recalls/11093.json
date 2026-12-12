@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11093,
+  "RecallNumber": "27135",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves StreamerBrightz lighted tassels, models I2731 and I2731-AM. The lighted tassels come in pastel iridescent colors and have a white plastic end that attaches to a bicycle. They are packaged with a paper label that has a rainbow and stars on a purple background with the words “TRY ME” “Weather Resistant” and “Batteries Included” printed on the front and the model numbers on the back.",
+  "URL": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+  "Title": "BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+  "ConsumerContact": "BRIGHTZ at 877-373-9156 from 9 a.m. to 4 p.m. ET Monday through Friday, email at recall@brightz.com, or online at brightz.com/pages/safety-recall-notice or BRIGHTZ.com and click “Safety Recall” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "StreamerBrightz Lighted Tassels, models I2731 and I2731-AM",
+    "Description": "",
+    "Model": "",
+    "Type": "Lights & Accessories",
+    "CategoryID": "2029",
+    "NumberOfUnits": "About 83,615"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/BRIGHTZ1.png?VersionId=G82b0hdKjOCXiDrKE1MQL0FLweNX1_7X",
+    "Caption": "Recalled StreamerBrightz Lighted Tassels"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/BRIGHTZ2.png?VersionId=QOasHLtKioZxpeB2LIxFBAMdXfGXLOyz",
+    "Caption": "Model number I2731 or I2731-AM is printed on the back of the recalled StreamerBrightz lighted tassels."
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nAcademy Sports Outdoors, DICK’S Sporting Goods, Target and other stores nationwide and online at Amazon.com, Walmart.com, Target.com, Brightz.com and other various eCommerce sites from March 2024 through October 2026 for about $15.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "BRIGHTZ, of Ottawa Lake, Michigan",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   },
+   {
+    "Country": "Vietnam"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The lighted tassels violate the mandatory safety standard for consumer products with button cell and coin batteries because the coin batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled lighted tassels immediately and contact BRIGHTZ for a full refund. BRIGHTZ will provide a prepaid shipping label for returning the recalled product.   \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "BRIGHTZ has recalled its StreamerBrightz Lighted Tassels, models I2731 and I2731-AM, because children can easily reach the coin batteries inside. The product and its packaging also lack legally required safety warnings. If swallowed, these batteries can cause severe internal chemical burns, serious injuries, or death.",
+  "next_steps": "Consumers should immediately stop using the recalled tassels and contact BRIGHTZ to receive a full refund. The company will give you a prepaid shipping label to send the product back. Any button cell batteries must be safely recycled or thrown away according to your local hazardous waste rules.",
+  "model": "gemini-3.8-flash"
+ }
+}

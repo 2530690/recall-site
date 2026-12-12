@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11099,
+  "RecallNumber": "27129",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves Olliege Halloween LED Finger Lights. The finger lights come in a 12-piece-set including six different colors: green, white, orange, blue, red and purple (two of each color). When activated, the finger lights project Halloween themed patterns.",
+  "URL": "https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "Title": "OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "ConsumerContact": "Olliege by email at lnbeywrecall@outlook.com.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Olliege Halloween LED Finger Lights",
+    "Description": "",
+    "Model": "",
+    "Type": "Lights & Accessories",
+    "CategoryID": "2029",
+    "NumberOfUnits": "About 170"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/OLLIEGE1.jpg?VersionId=pT6qBvpJbeQNF3Ve47chr_IyTotA7Usf",
+    "Caption": "Recalled Olliege Halloween LED Finger Lights"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/OLLIEGE2.png?VersionId=TeyJ8ol3Wd6Vv.TjSoH2ArnMnUkaUE9i",
+    "Caption": "Recalled Olliege Halloween LED Finger Lights with button cell batteries"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/OLLIEGE3.jpg?VersionId=Tmh.dItwLQM1Crwz0U2GONJMDvrNkJgv",
+    "Caption": "Recalled Olliege Halloween LED Finger Lights with button cell batteries and box"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com in September 2026 for about $20",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Shenzhen Jinzhou E-Commerce Co., Ltd. dba Olliege, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled finger light toys violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled toys immediately, take them away from children and contact Olliege for a full refund. Consumers will be asked to send a photo of the finger lights in the trash to lnbeywrecall@outlook.com. Consumers should then dispose of the product.   \n\nNote: Button cell batteries can be hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Olliege has recalled its Halloween LED Finger Lights because the button cell batteries inside are too easy for children to access. This design violates mandatory toy safety rules and creates a severe hazard, as swallowed batteries can lead to life-threatening internal chemical burns.",
+  "next_steps": "Immediately take the lights away from children, stop using them, and reach out to Olliege to receive a full refund. To get the refund, email a photo showing the lights in the trash to lnbeywrecall@outlook.com, then dispose of the batteries following your local hazardous waste guidelines.",
+  "model": "gemini-3.8-flash"
+ }
+}

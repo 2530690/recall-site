@@ -1,0 +1,88 @@
+{
+ "record": {
+  "RecallID": 11091,
+  "RecallNumber": "27127",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves FIODAY-branded bicycle helmet and pads sets. The sets consist of a helmet, knee pads, and elbow pads. Only the bicycle helmets are subject to this recall. The helmets were sold in white with pink flowers and in blue with dinosaurs, and in size small (S), fitting a head circumference of about 17 to 19.7 inches. The helmets have black padding, black straps, a black and red buckle and a red and black fit-adjusting knob at the back. The size is printed on sticker inside the helmet, and “X004YJZYW3” or “X004YK9TTV” is printed on the product packaging. ",
+  "URL": "https://cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+  "Title": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+  "ConsumerContact": "Min Deal by email FIODAYrecall@outlook.com.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+    "Description": "",
+    "Model": "",
+    "Type": "Headgear or Helmets",
+    "CategoryID": "1342",
+    "NumberOfUnits": "About 268"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Min1.png?VersionId=SrDH4HBXb9a4j_z6SrVJTdWDlYid60WQ",
+    "Caption": "Recalled FIODAY children’s bicycle helmet - white with pink flowers"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Min2.png?VersionId=_LhcUXP8kXdc221.FuabByLf7LCDOF5v",
+    "Caption": "Recalled FIODAY children’s bicycle helmet - blue with dinosaurs"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Min3.jpg?VersionId=CqDRYy3zZm9bpdZ3zBUSW6nz40gipTYY",
+    "Caption": "Size “S” is printed on a sticker inside the recalled FIODAY children’s bicycle helmet."
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Min4.png?VersionId=iqPYhLAKhE674r.6KVKstMmDBg4QR9Kv",
+    "Caption": "X004YJZYW3 or X004YK9TTV is printed on a label of the recalled FIODAY children’s bicycle helmet packaging."
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com in August 2026 for between $25 and $30.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Wuhan Minfan E-commerce Co., Ltd., dba Min Deal, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The bicycle helmets in the recalled sets violate the mandatory safety standard for bicycle helmets because the helmets do not comply with impact attenuation, positional stability, labeling and certification requirements. The helmets can fail to protect the user in the event of a crash, posing a serious risk of injury or death due to head injury.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the helmets immediately and contact Min Deal for a full refund. Consumers will be asked to destroy the helmet by cutting the straps and send a photo of the destroyed helmet to FIODAYrecall@outlook.com. Consumers should then dispose of the recalled product. Consumers can continue using the knee and elbow pads."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Min Deal has recalled the bicycle helmets included in FIODAY helmet and pads sets because they do not comply with mandatory safety standards. In a crash, the helmets can fail to provide proper stability and impact protection, creating a serious risk of severe head injury or death.",
+  "next_steps": "Stop using the helmets right away and contact Min Deal to receive a full refund. You must cut the straps to destroy the helmet, email a photograph of the destroyed helmet to FIODAYrecall@outlook.com, and then dispose of it. You may continue to use the knee and elbow pads.",
+  "model": "gemini-3.8-flash"
+ }
+}

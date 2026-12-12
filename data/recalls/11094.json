@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11094,
+  "RecallNumber": "27121",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves Quince electric, stainless steel salt and pepper mills. The mills were sold individually and in sets of two, measure about 8.42 inches high and about 2.16 inches in diameter and are powered by AAA batteries. The mills have a clear oval-shaped window on the front and a copper-colored grind-adjusting button on the top. “S” or “P” is printed on the top of the mills and “Quince” is printed on the box packaging.",
+  "URL": "https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+  "Title": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
+  "ConsumerContact": "Quince at 888-658-8875 from 9 a.m. to 5 p.m. ET Monday through Friday, or email at recalls@quince.com at http://quince.com/recalls or at http://quince.com by clicking on “Product Recall” at the bottom of the page for more information.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Electric Stainless-Steel Salt and Pepper Mills",
+    "Description": "",
+    "Model": "",
+    "Type": "Kitchen Gadgets, Not Elsewhere Classified",
+    "CategoryID": "601",
+    "NumberOfUnits": "About 9,235"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Quince1.png?VersionId=TVYDnXrrjDYEud4PXu1ry25AYhXXzIca",
+    "Caption": "Recalled Quince Electric Stainless-Steel Salt and Pepper Mills"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Quince2.png?VersionId=2WV8nqnA0hTXwdGwfzurinZOUK_t4wqX",
+    "Caption": "“S” or “P” is printed on the top of the recalled Salt and Pepper Mills."
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Quince3.png?VersionId=tvnKs.EbDg8EPDmEpqvZVZ9Ag83MgBh_",
+    "Caption": "“Quince” is printed on the box packaging of the recalled stainless-steel Salt and Pepper Mills"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Quince has received 18 reports of the mills overheating. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nQuince.com from January 2025 through October 2026 for between $35 and $60.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Quince, of San Francisco, California",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled electric salt and pepper mills can overheat while in use, posing risk of serious injury from burn and fire hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the mills immediately and contact Quince for a full refund to the original form of payment. Consumers will be asked to write “RECALL” in permanent marker on the front of the mills, to disassemble them and upload a photo of the marked mills in the trash to http://www.Quince.com/recalls."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Quince has recalled its battery-powered, stainless-steel electric salt and pepper mills. These appliances can overheat during operation, creating serious fire and burn hazards.",
+  "next_steps": "Stop using the mills immediately and contact Quince to get a full refund back to your original payment method. You will need to write \"RECALL\" in permanent marker across the front, disassemble the units, and submit a photo of the marked mills in the garbage at http://www.Quince.com/recalls.",
+  "model": "gemini-3.8-flash"
+ }
+}

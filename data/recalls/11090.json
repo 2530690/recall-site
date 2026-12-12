@@ -1,0 +1,93 @@
+{
+ "record": {
+  "RecallID": 11090,
+  "RecallNumber": "27125",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves Coleman Dual Fuel 2 Burner Camping Stove Model 424, Coleman Single Fuel 2 Burner Camping Stove Model 425, and the Valve/Generator replacement parts (4126601 and 4246601) used with models 424 and 425. The stoves consist of a metal case with a carrying handle and a removable external fuel tank assembly which attaches to the front of the stove. Model numbers 424 or 425 can be found on the label on the front of the stoves. ",
+  "URL": "https://cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+  "Title": "Coleman Recalls Camping Stoves Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "ConsumerContact": "The Coleman Company toll-free at 800-835-3278 from 9 a.m. to 5 p.m. ET Monday through Friday by email at www.coleman.com/support/contact-us, or online at https://recall.coleman.com or www.coleman.com and click on “Recalls and Safety Information” at the bottom of the page.  ",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Coleman 424 Dual Fuel and 425 Single Fuel 2 Burner Camping Stoves",
+    "Description": "",
+    "Model": "",
+    "Type": "Portable Gasoline Cooking Stoves/grills",
+    "CategoryID": "1345",
+    "NumberOfUnits": "About 2,122 (In addition, about 3,704 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/coleman-424-dual-fuel-and-425-single-fuel-2-burner-camping-stoves-recalled-due-burn"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Coleman1.png?VersionId=XsfD33OP59iknpdt22SlhlbPdrlsHbEb",
+    "Caption": "Recalled Coleman Dual Fuel 2-Burner Camping Stove in metal case"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Coleman2.png?VersionId=4nh_icdhhGrxEy8Chjv4Ou6lwluJvVHp",
+    "Caption": "Recalled Coleman Dual Fuel 2 Burner Camping Stove (valve assembly circled)"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Coleman3.png?VersionId=NN70.rccF.rRLzqC5aS7hjRI1kO1IgrQ",
+    "Caption": "Recalled Coleman 2 Burner Camping Stove, model number 424"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Coleman4.png?VersionId=KUvpS__5sPyoauceg.cs2gRy3tisWm6M",
+    "Caption": "Recalled Coleman 2 Burner Camping Stove, model number 425"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "The firm received 69 reports of fuel leaks, including 32 fires. No injuries were reported."
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "The Coleman Company, Inc., of Wichita, Kansas",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nRecreational Equipment Inc. (REI), True Value and Sportsman’s Warehouse and other recreational and sporting goods stores and on-line at coleman.com from January 2024 through October 2026 for about $190.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "United States"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The valve assembly within the fuel tank on the recalled stoves can fail to operate properly and enable excess fuel around the stove burners, posing a risk of serious injury or death from fire and burn hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled Coleman 2 Burner Camping Stoves immediately and register at https://recall.coleman.com/ to participate in the recall. Consumers can either request a free repair kit with instructions to repair the stove themselves or receive a prepaid shipping label to ship the recalled stove tank and valve assembly to the firm for a free repair."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Coleman has recalled its Model 424 Dual Fuel and Model 425 Single Fuel 2 Burner Camping Stoves, as well as valve/generator replacement parts 4126601 and 4246601. A faulty valve assembly in the fuel tank can release extra fuel around the burners. This issue creates dangerous fire and burn risks that could result in severe injury or death.",
+  "next_steps": "Stop using the recalled stoves right away and sign up online at https://recall.coleman.com/. You can either request a free do-it-yourself repair kit with instructions or ask for a prepaid shipping label to mail the stove tank and valve assembly to Coleman for a free repair.",
+  "model": "gemini-3.8-flash"
+ }
+}

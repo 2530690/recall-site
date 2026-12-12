@@ -1,0 +1,77 @@
+{
+ "record": {
+  "RecallID": 11092,
+  "RecallNumber": "27131",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves the HALO Lipstick Power Banks. The portable power banks have a foldable plug and two charging ports and came with a USB cable and a lanyard. They were sold in the following colors or patterns as described on the product packaging: black (Midnight, model HAL-PBK-0060); dark blue (Royal Blue, model HAL-PBK-0061); white and silver (Snow, model HAL-PBK-0062); beige with a colored stamp motif (Vintage Stamp, model HAL-PBK-0063); red and green with cardinal print (Cardinal Red, model HAL-PBK-0064); black and white with stylized paw print (Pawprint, model HAL-PBK-0085); teal and blue (Aqua, model HAL-PBK-0086); and pink and green with retro telephone motif (Call Me, model HAL-PBK-0087). The Halo logo is printed on the front of the power banks and the model on an attached label.",
+  "URL": "https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+  "Title": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+  "ConsumerContact": "Alliance Sports Group at 800-241-0275 from 8 a.m. to 5 p.m. CT Monday through Friday, email at customerservice@acgbrands.com or online at Halo.acgbrands.com/en_US/contact.html#recall or Halo.acgbrands.com and click on “Recalls” for more information.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "HALO Lipstick Power Banks",
+    "Description": "",
+    "Model": "",
+    "Type": "Adapter/Power Supply/Charger/Battery",
+    "CategoryID": "1808",
+    "NumberOfUnits": "About 101,270"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Alliance1.png?VersionId=oZ7KnjRM0kDukmZLMrDB5kHvFH29nJUX",
+    "Caption": "Recalled HALO Lipstick Power Bank (Product Retail Packaging, Product Plastic Tray, Lanyard USB-C to USB-C Charging Cable, User Manual, HALO Rapid Pack AC Lipstick Power Bank)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Alliance Sports Group has received ten reports of power banks overheating and/or igniting, including four incidents involving a fire and one report of a minor burn."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nHalo.acgbrands.com, Amazon.com and QVC.com from October 2023 through May 2026 for between $30 and $50.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Alliance Sports Group, LP, of Roanoke, Texas",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The power banks’ lithium-ion battery can overheat and ignite, posing a risk of serious injury or death from fire or burn hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the power banks immediately and contact Alliance Sports Group for a free replacement power bank, including shipping. Consumers will be asked to write, in permanent marker, “Recalled” on the power bank and go to Halo.acgbrands.com/en_US/contact.html#recall to submit a photo of the marked power bank. Consumers should then dispose of the recalled product in accordance with applicable laws and regulations.  \n \nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Alliance Sports Group has recalled HALO Lipstick Power Banks because their lithium-ion batteries can overheat and catch fire. This issue poses a severe hazard of burns, serious injury, or death.",
+  "next_steps": "Stop using the power banks right away, write \"Recalled\" on the device using a permanent marker, and upload a picture of it at Halo.acgbrands.com/en_US/contact.html#recall to get a free replacement with shipping included. Afterwards, safely dispose of the unit according to local regulations instead of throwing it into standard household trash or normal recycling bins.",
+  "model": "gemini-3.8-flash"
+ }
+}

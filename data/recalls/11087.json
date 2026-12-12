@@ -89,5 +89,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "SRAM has recalled certain RockShox ZEB bicycle forks, including the ZEB Ultimate, Ultimate Flight Attendant, Select+, and Select models. The affected forks can suddenly lose air pressure while in use, which can lead to a loss of steering control. This defect creates fall and crash hazards that could cause severe injuries or death.",
+  "next_steps": "Immediately stop riding any bicycle fitted with the recalled fork. Check the serial number on the back of the fork crown and find an authorized shop by visiting https://www.sram.com/en/dealer-locator. Bring the bike to a SRAM dealer to receive a free repair.",
+  "model": "gemini-3.8-flash"
+ }
 }

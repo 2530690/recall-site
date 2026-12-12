@@ -1,0 +1,97 @@
+{
+ "record": {
+  "RecallID": 11095,
+  "RecallNumber": "27128",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves two different rainbow mystery squishy bun toy models. Both TC-613 and 02176-7 models were sold in multiple translucent colors, containing glitter and water beads, have a cartoon face and came in a tan plastic container shaped like a bamboo bun steamer. For model TC-613, “Glow in dark” is printed on the front of the removable package labeling. Model 02176-7 has a unicorn horn and ears.",
+  "URL": "https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "Title": "The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+  "ConsumerContact": "The T-Shirt Guys by email at tshirtsguys@gmail.com ",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Rainbow Mystery Squishy Bun Toys",
+    "Description": "",
+    "Model": "",
+    "Type": "Toys",
+    "CategoryID": "1386",
+    "NumberOfUnits": "About 4,752"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/TShirtGuys1.png?VersionId=5cIgEHGy_RVeuuZodGy2xldpRREfkA8X",
+    "Caption": "Recalled Rainbow Mystery Squishy Buns packaging, Model TC-613"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/TShirtGuys2.png?VersionId=3VgjMQ9KdgfgKJDpHHHl2uLvz3UE6aKS",
+    "Caption": "Recalled Rainbow Mystery Squishy Buns packaging full label, Model TC-613"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/TShirtGuys3.png?VersionId=1oVnp0PlbCxU2n9BxcUnmIaHf9xnpSY8",
+    "Caption": "Recalled Rainbow Mystery Squishy Buns and tan plastic container, Model TC-613"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/TShirtGuys4.png?VersionId=xhb30iOwT.4o8FOQ7j8.qq6B_CXZh5ZM",
+    "Caption": "Recalled Rainbow Mystery Squishy Buns packaging, Model 02176-7"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/TShirtGuys5.png?VersionId=Plg81uyYspDqUEYf63iihpM8PZ.J2U1n",
+    "Caption": "Recalled Rainbow Mystery Squishy Buns and tan plastic container, Model 02176-7"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/TShirtGuys6.png?VersionId=E_8oiKRXlu3nNZA3hk2euviX1G6uCNDq",
+    "Caption": "Recalled Rainbow Mystery Squishy Buns, Model 02176-7"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nHappy Moments mall kiosks and The T-Shirt Guys in California from March 2026 through August 2026 for about $2.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [
+   {
+    "Name": "The T-Shirt Guys, of Los Angeles, California",
+    "CompanyID": ""
+   }
+  ],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The mystery squishy bun toys violate the mandatory safety standard for toys because the water beads inside the buns expand larger than permitted, posing a deadly ingestion hazard. If a water bead is ingested, it can pose ingestion, choking, and intestinal obstruction hazards inside a child’s body, resulting in severe discomfort, vomiting, dehydration and a risk of death to a child.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled toys immediately and contact The T-Shirt Guys for a full refund. Consumers will be asked to write in permanent marker “RECALLED” on the squishy buns and its tan plastic container and send a photo of the marked toys in the trash to tshirtsguys@gmail.com. Consumers should then dispose of the recalled product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "The T-Shirt Guys has recalled about 4,752 Rainbow Mystery Squishy Bun Toys, covering models TC-613 and 02176-7. The toys break mandatory safety regulations because the water beads inside expand bigger than allowed. If swallowed, these beads can cause choking, bowel blockages, severe illness, or fatal injuries.",
+  "next_steps": "Stop using the toys right away and reach out to The T-Shirt Guys at tshirtsguys@gmail.com for a full refund. You must mark \"RECALLED\" in permanent ink on the squishy bun and its tan plastic container, send a photo of the marked item in the trash to the company's email, and throw the product away.",
+  "model": "gemini-3.8-flash"
+ }
+}

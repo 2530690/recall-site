@@ -1,0 +1,93 @@
+{
+ "record": {
+  "RecallID": 11098,
+  "RecallNumber": "27126",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves certain model year 2026 and 2027 Trek Marlin 4, 5, 6, and 7 bicycles. The bicycles come in multiple colors. “Trek” is printed on the downtube and “Marlin” is printed on the top tube of the bicycles. To determine if your bicycle is included in this recall, enter the bicycle serial number in the look-up tool at www.trekbikes.com/us/en_US/marlin-recall-inquiry/. The bicycle’s serial number begins with WTU and is located on the bottom bracket near the crankset, underneath the bicycle and between the pedals.",
+  "URL": "https://cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "Title": "Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard",
+  "ConsumerContact": "Trek toll-free at 800-373-4594 from 8 a.m. to 6 p.m. CT Monday through Friday, online at https://www.trekbikes.com/us/en_US/recalls or https://www.trekbikes.com/us/en_US/ and click on “Recalls” at the bottom of the page for more information.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "2026 and 2027 Trek-branded Marlin 4, 5, 6, and 7 Bicycles",
+    "Description": "",
+    "Model": "",
+    "Type": "Bicycles & Accessories",
+    "CategoryID": "1850",
+    "NumberOfUnits": "About 8,730 (In addition, about 1,055 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Trek1.gif?VersionId=20iqswoKDxHzNFy4qYO1cRCtgvqMbvI.",
+    "Caption": "Location of Serial Numbers on Recalled Bikes"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Trek2_0.jpg?VersionId=nS9ZiGo6t_ZhLxG7uSxK._HNx5aa1mpS",
+    "Caption": "Recalled Trek Marlin 4"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Trek3.gif?VersionId=p1rmAPpyZaatjF4Q6M7_fDt.mdfPzE7e",
+    "Caption": "Recalled Trek Marlin 5"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Trek4.gif?VersionId=ywtI4kwtYrXEX4TcFqzq.wRKqIYBakfS",
+    "Caption": "Recalled Trek Marlin 6"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Trek5.jpg?VersionId=AMoguLrSIlvlE.T2rd8FQOh3tbcMS9lk",
+    "Caption": "Recalled Trek Marlin 7"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nTrek stores and Trek authorized retailers nationwide and online from June 2026 through October 2026 for between $600 and $1,400.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Trek Bicycle Corporation, of Waterloo, Wisconsin",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "Cambodia"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "A crack can form in the head tube of the recalled bicycles, which can allow the fork to separate from the bicycle frame, posing a risk of serious injury from a fall hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled bicycle immediately and bring it to an authorized Trek dealer for a free replacement bicycle of similar value to the original bicycle purchased. Consumers can locate their nearest dealer at https://www.trekbikes.com/us/en_US/store-finder/."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Trek has recalled certain model year 2026 and 2027 Marlin 4, 5, 6, and 7 bicycles. A crack can form in the frame's head tube, which may allow the fork to detach. This problem poses a fall hazard that could lead to serious injuries.",
+  "next_steps": "Stop riding the recalled bicycle immediately. Bring the bike to an authorized Trek dealer to receive a free replacement bicycle of comparable value to the original one purchased. You can find your local shop at https://www.trekbikes.com/us/en_US/store-finder/.",
+  "model": "gemini-3.8-flash"
+ }
+}

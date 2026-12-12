@@ -1,0 +1,89 @@
+{
+ "record": {
+  "RecallID": 11097,
+  "RecallNumber": "27134",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves the Magnecron MAGLEV fidget bracelets and necklaces, original and gold-plated editions. The modular jewelry consists of a nylon cord with strung magnets and a clasp. The bracelets were sold in custom lengths. The necklace measures about 30 inches long.",
+  "URL": "https://cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+  "Title": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
+  "ConsumerContact": "Magnicore Laboratories by email at magnicorelaboratoriesllc@gmail.com",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Magnecron MAGLEV Fidget Magnetic Bracelets and Necklaces",
+    "Description": "",
+    "Model": "",
+    "Type": "Jewelry",
+    "CategoryID": "2016",
+    "NumberOfUnits": "About 200 (In addition, about three were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/magnicore-laboratories-llc-fidget-bracelet-recalled-due-ingestion-hazard"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Magnicore1.jpg?VersionId=yVoaz4kbeNgAmdebYDVccIvcvBGM2w_U",
+    "Caption": "Recalled Magnecron MAGLEV Fidget Bracelet - original"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Magnicore2.jpg?VersionId=4O0PMyT3I739iRRRFE2GNNc2rv_jHG5t",
+    "Caption": "Recalled Magnecron MAGLEV Fidget Bracelet - gold-plated"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Magnicore3.jpg?VersionId=qkWbmyiH7SBM6hupWSoss2fCdbXJyqgL",
+    "Caption": "Recalled Magnecron MAGLEV Fidget Necklace"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Magnicore Laboratories has received three reports of the jewelry’s magnets separating. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "Magnicore Laboratories LLC, of Madison, Wisconsin",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nKickstarter.com from May 2025 through December 2025 for between $27 and $149.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "United States"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled jewelry violates the mandatory standard for magnets because the high-powered magnets can break apart or loosen and detach, posing an ingestion hazard. When high-powered magnets are swallowed, the ingested magnets can attract each other, or other metal objects, and become lodged in the digestive system. This can result in perforations, twisting, and/or blockage of the intestines, blood poisoning and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the jewelry immediately and contact Magnicore Laboratories for a full refund. Consumers will receive a pre-paid shipping label to return the recalled product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Magnicore Laboratories has recalled its Magnecron MAGLEV fidget magnetic necklaces and bracelets because they fail to meet mandatory safety standards for magnets. The high-powered magnets can detach or break apart, creating a dangerous ingestion hazard. If swallowed, the magnets can pull together inside the digestive tract, potentially causing severe internal blockages, intestinal damage, blood poisoning, or death.",
+  "next_steps": "Immediately stop using the recalled jewelry. Contact Magnicore Laboratories to receive a pre-paid return shipping label and get a full refund.",
+  "model": "gemini-3.8-flash"
+ }
+}

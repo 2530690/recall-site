@@ -52,5 +52,9 @@
   "Remedies": [],
   "RemedyOptions": []
  },
- "ai": null
+ "ai": {
+  "summary": "Make Believe Ideas has recalled 'I Spy a Fly!' board books featuring a green frog on the front cover and ISBN 9781836422594 or 9781836427131 on the back. The four plastic wings on the purple fly on the last page can detach when pulled. These separated pieces pose a choking hazard to small children.",
+  "next_steps": "The official recall notice does not state any remedy or specific action options for owners to follow.",
+  "model": "gemini-3.8-flash"
+ }
 }

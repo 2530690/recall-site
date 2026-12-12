@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11100,
+  "RecallNumber": "27130",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves Oitnlaughter Video Game Finger Lights. The finger lights come in a 36-piece-set including the colors red, blue, purple, green, orange and pink. When activated, the finger lights project six game designs (arcade joystick, game controller, handheld game console, classic gamepad, retro game controller and arcade cabinet). Each finger light measures approximately 5.4 cm (2.1 inches) tall and 1.9 cm (0.7 inches) wide. The finger lights have “Oitnlaughter” and “DM0004” printed on labels located on the outer packaging.",
+  "URL": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+  "Title": "Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "ConsumerContact": "Oitnlaughter by email at delightmi@outlook.com.",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Oitnlaughter Video Game LED Finger Lights",
+    "Description": "",
+    "Model": "",
+    "Type": "Lights & Accessories",
+    "CategoryID": "2029",
+    "NumberOfUnits": "About 947"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Oitnlaughter1.jpg?VersionId=jONMb3Eb1itQJoK64pZZEuzaxxcYn8vv",
+    "Caption": "Recalled Oitnlaughter Video Game LED Finger Lights"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Oitnlaughter2.png?VersionId=OHBfASeTVEsRCEwTiBFXmkRMTBIIrqBL",
+    "Caption": "Recalled Oitnlaughter Video Game LED Finger Lights with button cell batteries"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Oitnlaughter3.png?VersionId=elPMFrdx8PvYcQ457K_YySwWXV6_q2gA",
+    "Caption": "Recalled Oitnlaughter Video Game LED Finger Lights designs"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from July 2025 to November 2026 for about $14.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Shenzhen Dami Trading Co., Ltd., dba Oitnlaughter, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled finger light toys violate the mandatory safety standard for children’s toys because the toys contain button cell batteries that can be easily accessed by children. If button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, including internal chemical burns, and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled toys immediately, take them away from children and contact Oitnlaughter for a full refund. Consumers will be asked to send a photo of the finger lights in the trash to delightmi@outlook.com. Consumers should then dispose of the product.  \n\nNote: Button cell batteries can be hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "About 947 sets of Oitnlaughter Video Game LED Finger Lights are being recalled because their button cell batteries are too easy for children to access. This design breaks mandatory safety standards for toys. Swallowing these batteries can cause severe internal chemical burns or death.",
+  "next_steps": "Immediately take the lights away from children, stop using them, and contact Oitnlaughter at delightmi@outlook.com for a full refund. To qualify for the refund, email them a picture of the finger lights placed in the garbage, then safely discard the product and follow local hazardous waste rules for the batteries.",
+  "model": "gemini-3.8-flash"
+ }
+}

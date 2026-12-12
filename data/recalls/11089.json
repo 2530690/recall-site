@@ -1,0 +1,95 @@
+{
+ "record": {
+  "RecallID": 11089,
+  "RecallNumber": "27122",
+  "RecallDate": "2026-12-10T00:00:00",
+  "Description": "This recall involves Nutribullet 600 and 900 series blenders. The personal blenders come in a variety of colors and include a 600-watt or 900-watt motor. “Nutribullet” is printed on the front of the blender’s base and “600W” or “900W” is embossed on the underside. A full list of blender models with photographs included in this recall is available at www.600-900w-blenderrecall.expertinquiry.com.  ",
+  "URL": "https://cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
+  "Title": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards",
+  "ConsumerContact": "Capital Brands toll-free at 866-204-6110 from 8 a.m. to 5 p.m. ET Monday through Friday, email at CapitalBrands5077@sedgwick.com or online at www.600-900w-blenderrecall.expertinquiry.com or go to www.nutribullet.com and click on “Product Recalls” at the top of the page for more information. ",
+  "LastPublishDate": "2026-12-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Nutribullet 600 and 900 series personal blenders",
+    "Description": "",
+    "Model": "",
+    "Type": "Blenders",
+    "CategoryID": "1852",
+    "NumberOfUnits": "About 31.5 million (In addition, about 782,914 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/nutribullet-600-and-900-series-personal-blending-cups-recalled-due-burn-and-0"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Nutribullet1.png?VersionId=AEnK0ZEXDU7X2SHT2DST_uLArxrnFtEL",
+    "Caption": "Recalled Nutribullet 600 Series Blender"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Nutribullet2.png?VersionId=6qO.8dCwTbbqTfHoKefLCZNiF3hyeDCT",
+    "Caption": "Recalled Nutribullet Pro 900 Series Blender"
+   },
+   {
+    "URL": "https://cpsc.gov/s3fs-public/Nutribullet3.png?VersionId=fD67SzwC_KmvrVyZ0J88XlxeIUnwWCWn",
+    "Caption": "“600W or “900W” is embossed on the underside of the recalled Nutribullet blenders"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Capital Brands has received over 1,350 reports of incidents involving the 600 and 900 series blenders since 2012. This includes over 330 incidents resulting in laceration and/or burn injuries to consumers’ hands, arms, face and body, many of which resulted in first- or second-degree burns."
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "Capital Brands Distribution, LLC, of Los Angeles, California",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nWal-Mart, The Home Depot, Target, Best Buy, Macy’s, QVC, Sams Club and BJ’s Wholesale Club stores nationwide and online at Amazon.com and Nutribullet.com from March 2012 through November 2026 for between $65 and $120.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   },
+   {
+    "Country": "Thailand"
+   },
+   {
+    "Country": "Indonesia"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled blenders can over-pressurize and forcibly separate, posing burn and laceration hazards when the rim of the cup is damaged.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should inspect the blender’s cup for damage along the rim of the cup for any visible indentations or notches. If such damage is present, consumers will be instructed to photograph this damage, register on the recall website www.600-900w-blenderrecall.expertinquiry.com and upload the photograph to receive a free replacement cup. Consumers should not dispose of cups until the photograph has been approved. Consumers should stop using their Nutribullet blender immediately with any cups that show damage along the rim: damage to this area can allow pressurized gas or liquid to escape and cause the cup and blade assembly to forcibly separate.  \n\nConsumers will also receive an updated instructions and warnings package that includes an updated instruction sheet and a warning sticker label that emphasize only blending in one-minute increments and never blending hot or carbonated ingredients."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Capital Brands has recalled about 31.5 million Nutribullet 600 and 900 series personal blenders. If the rim of a blending cup is damaged, the blender can build up excess pressure and burst apart violently. This malfunction poses severe risks of lacerations and burn injuries to users.",
+  "next_steps": "Owners should check their blending cups for notches or indentations along the rim and stop using any damaged cups right away. If your cup is damaged, photograph the issue, register and submit the picture at www.600-900w-blenderrecall.expertinquiry.com to get a free replacement, and do not throw the cup away until your photo is approved. Consumers will also receive updated safety instructions and warning labels emphasizing proper blending limits.",
+  "model": "gemini-3.8-flash"
+ }
+}
