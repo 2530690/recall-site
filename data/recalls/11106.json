@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11106,
+  "RecallNumber": "27143",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Forney pressure washer hoses (item number 75183). The black rubber hoses measure 3/8 inch in diameter and 50 feet long and are used to carry pressurized water from a pressure washer to a spray gun. Each hose has metal male-threaded fittings at both ends. The Forney name, maximum pressure rating in pounds per square inch (PSI) and maximum temperature rating are printed on the outside of the hose.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Forney-Recalls-Pressure-Washer-Hoses-Due-to-Risk-of-Serious-Injury-from-Impact-and-Burn-Hazards",
+  "Title": "Forney Recalls Pressure Washer Hoses Due to Risk of Serious Injury from Impact and Burn Hazards",
+  "ConsumerContact": "Forney Industries toll-free at 800-521-6038 from 7 a.m. to 5 p.m. MT Monday through Friday, email at customerservice@forneyind.com or online at https://www.forneyind.com/technical-bulletins-and-recalls or https://www.forneyind.com, click on “More” at the top of the page and then on “Technical Bulletins and Recalls” for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Forney Pressure Washer Hose, Premium Grade, 3/8 inch x 50 ft hose",
+    "Description": "",
+    "Model": "",
+    "Type": "Greenhouse or Gardening Supplies (excl hoses, sprayers, etc",
+    "CategoryID": "874",
+    "NumberOfUnits": "About 5,252 (In addition, about 14 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/forney-industries-38-inch-x-50-foot-pressure-washer-hose-recalled-due-injury-hazard"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Forney1_0.png?VersionId=HjiZRdKCdVA_WnBX9AfXCI3vK3Q5mXnw",
+    "Caption": "Recalled Forney® Pressure Washer Hose item number 75183"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Forney2_0.png?VersionId=FTvWQmmyEBgIqHvWIWS61eyNHUA_Cumi",
+    "Caption": "Recalled Forney® Pressure Washer Hose item number 75183 Packaging Label"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "The firm has received eight reports of hoses leaking, including reports of fittings separating from the hoses. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nNAPA, ACE Hardware, Do It Best and other hardware stores nationwide and online at napaonline.com, acehardware.com and doitbest.com from February 2026 through October 2026 for about $150.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Forney Industries, of Fort Collins, Colorado",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   },
+   {
+    "Country": "Malaysia"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled pressure washer hose’s fittings can leak cold or hot water or forcibly separate from the hose when pressurized, posing risk of serious injury from impact and burn hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the Forney pressure washer hoses (item 75183) immediately and return the hoses to the place of purchase for a full refund. Consumers who are unsure whether their hose is included in the recall should stop using it and contact Forney for assistance."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

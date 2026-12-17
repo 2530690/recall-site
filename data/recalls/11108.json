@@ -1,0 +1,73 @@
+{
+ "record": {
+  "RecallID": 11108,
+  "RecallNumber": "27152",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves iGarden P-series swim jets sold under model numbers P100, P160, P200, P230 and P1100. The swim jets consist of a silver metal housing with a large circular jet opening in the front. The plastic insert at the jet opening resembles a wheel with a small round plastic hub connecting eight spokes. The body and back of the housing have inlets to pull in water. The swim jets come with a control box, control box cover, mounting bracket, front wire cover, upper wire cover and remote control. The model number and 18-digit serial number are printed on labels located on the rear of the swim jets’ control box and in the “Device Information” screen on the iGarden APP. The 18-digit serial number is also marked on the swim jets’ body. The recalled swim jets’ serial numbers all begin with “35010”.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/iGarden-Recalls-Swim-Jets-Due-to-Entrapment-and-Drowning-Hazards-Violate-Virginia-Graeme-Baker-Pool-Spa-Safety-Act",
+  "Title": "iGarden Recalls Swim Jets Due to Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act\n",
+  "ConsumerContact": "iGarden toll-free at 888-525-9892 from 9 a.m. to 9 p.m. ET Monday through Sunday, email at recall@igarden.ai or online at https://www.igarden.ai/en/swim-jet-p-recall or at https://store.igarden.ai/ and click on “Recall Information” at the bottom of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "iGarden P-Series Swim Jets",
+    "Description": "",
+    "Model": "",
+    "Type": "Swimming Pool Equipment",
+    "CategoryID": "733",
+    "NumberOfUnits": "About 1,789"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/iGarden1.png?VersionId=hrP6gVzAsT7DoavypjuaItrgnXy1qpvN",
+    "Caption": "iGarden P-Series Swim Jets (P100, P160, P200, P230 and P1100)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "iGarden has received one report of hair getting caught in the swim jet. No injuries have been reported."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com, Bestbuy.com, Store.iGarden.ai and Walmart.com from July 2025 through September 2026 for between $2,000 and $4,000.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "iGarden International Inc., of Casper, Wyoming",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The swim jets violate the entrapment protection standards of the Virginia Graeme Baker Pool and Spa Safety Act (VGBA), posing an entrapment hazard to swimmers and bathers. The swim jets also do not bear the required product markings, statements regarding the service life of the swim jets, and do not include installation and maintenance instructions.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately unplug and stop using the iGarden P-series swim jets and contact iGarden for a full refund. To receive a refund, consumers will be asked to contact iGarden to request a prepaid package label to ship the product to iGarden for destruction. Once the return is processed, consumers will receive a full refund."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

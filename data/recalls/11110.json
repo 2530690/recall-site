@@ -1,0 +1,89 @@
+{
+ "record": {
+  "RecallID": 11110,
+  "RecallNumber": "27138",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Arbor Scientific Digital Stopwatch Timers, Model 52-3200 and Digital Calipers, Model 01-1030.  The Digital Stopwatch Timers come in white and have red buttons and yellow cords. The digital calipers are approximately 9.25 in length and come in black with a stainless-steel ruler. ",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+  "Title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+  "ConsumerContact": "Arbor Scientific at 800-367.-6695 from 8:30 a.m. to 5 p.m. ET Monday through Friday, by email at helpdesk@arborsci.com or at www.arborsci.com and click “Recall Information” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Arbor Scientific Digital Stopwatch Timers and Digital Calipers",
+    "Description": "",
+    "Model": "",
+    "Type": "Timers",
+    "CategoryID": "2174",
+    "NumberOfUnits": "About 2,289"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Arbor1.jpg?VersionId=RZ42pw_faAI6o.iCBeskOnWiHJGxF0Rg",
+    "Caption": "Recalled Digital Stopwatch Timer (front view)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Arbor2.jpg?VersionId=74_9ZxnuOqEnnxL7l9Uc_n0NPRM5X9f8",
+    "Caption": "Recalled Digital Stopwatch Timer (back view showing battery compartment)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Arbor3.jpg?VersionId=YL7FjH0sOoRBxaVE8M1FbYJgdRSWmeyM",
+    "Caption": "Recalled Digital Caliper (front view)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Arbor4.jpg?VersionId=8lggsJOZwhZuRp9CoZj6cXrqa9Kyr9fp",
+    "Caption": "Recalled Digital Caliper (showing battery compartment)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Arbor5.jpg?VersionId=fSK.YA9yrIu1h5wpIFSbpxe6XQCTDLyc",
+    "Caption": "Recalled Digital Caliper (back view)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nArborsci.com from March 2024 through July 2026 for about $9 for the timers and about $35 for the calipers.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "ASI Associate, Inc., dba Arbor Scientific, of Saline, Michigan",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the products immediately and contact Arbor Scientific for a replacement. Consumers will be asked to email helpdesk@arborsci.com with the subject line “Stopwatch Recall” or “Caliper Recall” and include a photograph showing the product being disposed of in the trash. \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": null
+}

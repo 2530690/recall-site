@@ -1,0 +1,73 @@
+{
+ "record": {
+  "RecallID": 11105,
+  "RecallNumber": "27145",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves LiCB-branded lithium button cell and coin batteries. The 3V batteries are silver. The CR1225 batteries were sold in a single pack of five batteries and the CR1632 batteries were sold as two packs, each with five batteries. The brand name, “LiCB” and either “CR1225” or “CR1632” are embossed on the battery and printed on the product packaging.\n\n",
+  "URL": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+  "Title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+  "ConsumerContact": "LiCB by email at LiCBCoinBatteryrecall@outlook.com",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "LiCB Lithium CR1225 Button Cell and CR1632 Coin 3V Batteries",
+    "Description": "",
+    "Model": "",
+    "Type": "Adapter/Power Supply/Charger/Battery",
+    "CategoryID": "1808",
+    "NumberOfUnits": "About 107,701 (including about 94,000 that were previously recalled on May 14, 2026)"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/LiCB1.png?VersionId=Wo5pqzI9qtpj8BS0UJSjmu8R9VW9cCjP",
+    "Caption": "Recalled LiCB CR1225 and CR1632 3V Batteries"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "Guangzhou Lichengbei Battery Technology Co., Ltd., dba LiCB, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from May 2026 through September 2026 for between $4 and $7.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns, and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the batteries immediately, place them in an area that children cannot access and contact LiCB for a full refund. Consumers should dispose of the batteries according to local hazardous waste guidelines.   \n\n\nNote: Button cell and coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

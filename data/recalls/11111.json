@@ -1,0 +1,81 @@
+{
+ "record": {
+  "RecallID": 11111,
+  "RecallNumber": "27146",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves NIOIIKIT rocking chairs model number: RC-01, SKU: CZRC-001FN. The chairs come in black, dark gray, green, ivory, khaki, light blue, light gray, olive green, orange, pink and yellow. The rocking chairs have an upholstered seat and back with a black metal frame connecting the seat to two wooden rocking feet. The model number is located on the outer packaging on the chair. If the outer packaging has already been discarded, consumers can check if their chair is included in this recall by looking for the product label on the chair. Any chair without a product label is included in the recall.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+  "Title": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+  "ConsumerContact": "NIOIIKIT at NIOIIKIT-chair-recall@outlook.com ",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "NIOIIKIT Rocking Chairs",
+    "Description": "",
+    "Model": "",
+    "Type": "Rocking Chair",
+    "CategoryID": "239",
+    "NumberOfUnits": "About 4,471"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/NIOIIKIT1.jpg?VersionId=oSuJ0wi8jJy9yVlbqKhbbCYjDbwhLmAZ",
+    "Caption": "Recalled NIOIIKIT Rocking Chairs (Black, Ivory, Khaki and Light Blue)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/NIOIIKIT2.jpg?VersionId=ne6jF46r8mziRNANHCAYe21jDAEio5cS",
+    "Caption": "Recalled NIOIIKIT Rocking Chairs (Light Gray, Olive Green, Orange and Pink)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/NIOIIKIT3.jpg?VersionId=d5wsDRD38Qd44rksfRYLx_BEy0JTI7z8",
+    "Caption": "Recalled NIOIIKIT Rocking Chairs (Label)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Twenty-seven reports of the rocking chairs collapsing while in use. Four injuries have been reported including contusions to the head."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from July 2025 through November 2025 for between $100 and $230.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Shenzhenyixingchendianzishangwuyouxiangongsi dba NIOIIKIT of China",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The chairs can collapse during use, posing a risk of serious injury or death from a fall.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled rocking chairs immediately, dispose of them and contact NIOIIKIT for a full refund."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

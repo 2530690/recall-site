@@ -1,0 +1,81 @@
+{
+ "record": {
+  "RecallID": 11102,
+  "RecallNumber": "27153",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves CLAM-branded rechargeable hand warmers. The gray with blue hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adjustable-heat hand warmers have LED indicator lights on the hard plastic shell and come with a silicone lanyard.  The white “CLAM” logo is printed on the top of the hand warmers and on the product packaging and model number “OC-H01” on the underside of the unit. ",
+  "URL": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+  "Title": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "ConsumerContact": "CLAM Outdoors at 763-231-4120 from 8 a.m. to 5 p.m. ET Monday through Friday, by email at recall@clamoutdoors.com, or online at https://clamoutdoors.com/pages/hand-warmer-recall or https://clamoutdoors.com/ and click on “PRODUCT RECALLS” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "CLAM Rechargeable Hand Warmers",
+    "Description": "",
+    "Model": "",
+    "Type": "Electric Blankets/Warmers",
+    "CategoryID": "1923",
+    "NumberOfUnits": "About 3,000"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/CLAM1.png?VersionId=JHC2gw6LvGxwCBWF.OBfrifxNNg4tsZ5",
+    "Caption": "Recalled CLAM Outdoors rechargeable hand warmer"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/CLAM2.jpg?VersionId=zS4mwRGBPz2ajmib1YD2H.tDlfqj5mDy",
+    "Caption": "Model number “OC-H01” is printed on the underside of the recalled CLAM Outdoors rechargeable hand warmers."
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/CLAM3.png?VersionId=p3q2PFXvIGsOI.fpU57kshy9c6DYpLlY",
+    "Caption": "Recalled CLAM Outdoors rechargeable hand warmer – in package"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nScheels, Cabela’s, Dick’s Sporting Goods and other stores nationwide and online at https://clamoutdoors.com from September 2023 through March 2024 for about $50.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [
+   {
+    "Name": "CLAM Outdoors, of Rogers, Minnesota",
+    "CompanyID": ""
+   }
+  ],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled hand warmers immediately and contact CLAM Outdoors for a full refund or a $50 store credit. Consumers will be asked to go to https://clamoutdoors.com/pages/hand-warmer-recall  to obtain a claim number and instructions to destroy the hand warmers by writing in permanent marker “Recalled” on the product and send a photo, showing the marked hand warmer and the product’s model to recall@clamoutdoors.com. Consumers should then dispose of the recalled product with the lithium-ion battery, in accordance with applicable local and state hazardous waste regulations. \n\nNote: Do not throw this recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

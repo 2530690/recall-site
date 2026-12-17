@@ -1,0 +1,76 @@
+{
+ "record": {
+  "RecallID": 11112,
+  "RecallNumber": "27139",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Bayue Roll-Up Bamboo Blinds, model ZL-26721-12. The blinds were sold in coffee, natural, maroon, carbonized and black and in sizes ranging from 28 to 65 inches wide and 40 to 63 inches high. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail, and cords used to raise and lower the blinds. The blinds do not have any labels. ",
+  "URL": "https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+  "Title": "BAYUE-AC Recalls Roll-up Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+  "ConsumerContact": "BAYUE-AC by email at bayueproductrecall@163.com.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Bayue Roll-up Bamboo Blinds",
+    "Description": "",
+    "Model": "",
+    "Type": "Blinds, Shades & Cords",
+    "CategoryID": "1853",
+    "NumberOfUnits": "About 890"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/BAYUE-AC1.jpg?VersionId=UTpFRW5N8GW_Ixf.FK5lcptqM8L_PzWD",
+    "Caption": "Recalled Bayue Roll-up Bamboo Blind"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from February 2024 through October 2026 for between $20 and $35.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Shanxi Yugao E-Commerce Co., Ltd., dba BAYUE-AC, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled blinds immediately and contact BAYUE-AC for a full refund. Consumers will be asked to destroy the blinds by cutting the cords and writing “RECALLED” on the blinds’ headrail in permanent marker. A photo of the destroyed product should be sent to bayueproductrecall@163.com. Consumers should then dispose of the product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "BAYUE-AC has recalled about 890 Bayue Roll-up Bamboo Blinds, model ZL-26721-12, because they violate federal safety regulations for window coverings. The long operating cords and accessible inner cords create strangulation and entanglement hazards that can lead to serious injury or death in children.",
+  "next_steps": "Stop using the blinds immediately and contact BAYUE-AC to obtain a full refund. You must destroy the blinds by cutting their cords, mark \"RECALLED\" in permanent marker on the headrail, email a photo of the destroyed product to bayueproductrecall@163.com, and then discard the blinds.",
+  "model": "gemini-3.8-flash"
+ }
+}

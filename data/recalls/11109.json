@@ -1,0 +1,73 @@
+{
+ "record": {
+  "RecallID": 11109,
+  "RecallNumber": "27144",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Anrli Youth 36V 500W Electric All-Terrain Vehicles (ATVs), sold under Wayfair SKU ARCI1106. The youth ATVs come in black, red and blue. The youth ATVs do not have any distinguishing labels.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Guangdong-Global-Lihua-Technology-Group-Recalls-Anrli-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+  "Title": "Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+  "ConsumerContact": "Guangdong Global Lihua Technology Group at 917-216-4138 from 9 a.m. to 5 p.m. ET Monday through Friday or email wylewa@163.com.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Anrli Youth All-Terrain Vehicles (ATVs)",
+    "Description": "",
+    "Model": "",
+    "Type": "All Terrain Vehicles (ATVs)",
+    "CategoryID": "1817",
+    "NumberOfUnits": "About 224"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Guangdong1.jpg?VersionId=_jEyDZflYVmS2kxXXpvYHBrJW8T4GhKa",
+    "Caption": "Recalled Anrli Youth ATV, SKU ARCI1106 (red)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nWayfair.com from July 2025 through May 2026 for about $570.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Guangdonghuanqiulihuakejijingsi (Guangdong Global Lihua Technology Group Co., Ltd.), of China",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled youth ATVs violate the federal mandatory ATV safety standard posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard.  \n\n\nAdditionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety, and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled youth ATVs immediately and contact Guangdong Global Lihua Technology Group for a full refund. Consumers will be asked to call 917-216-4138 or contact wylewa@163.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up and transportation."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

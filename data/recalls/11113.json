@@ -1,0 +1,81 @@
+{
+ "record": {
+  "RecallID": 11113,
+  "RecallNumber": "27147",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Preppy Goose-branded pajama sets. The satin pajamas have a long-sleeved shirt with buttons and a front pocket and matching pants The pajama sets were sold in children’s sizes 6/6X, 7/8, 10/12 and 14/16, and in the following prints and colors: blue (Disco Cherries), purple (Santa Hats), red (Christmas Cookies), pink (Nutcracker) and green (Christmas Smiley). “Preppy Goose” and the size are printed on a sewn-in neck label and “RN# 133939” “LOT # FW25PJ” and “DATE AUG 2025” on a side-seam label.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Preppy-Goose-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear",
+  "Title": "Preppy Goose Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children’s Sleepwear",
+  "ConsumerContact": "Preppy Goose by email at operations@limeapple.com or online at  www.limeapple.com/pages/safety-recall or www.limeapple.com and click “Recall” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Preppy Goose Children’s Pajama Sets",
+    "Description": "",
+    "Model": "",
+    "Type": "Nightwear",
+    "CategoryID": "123",
+    "NumberOfUnits": "About 831"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Preppy1.png?VersionId=rJx.OEszNibUjYL7ElaQi4X7oD4zsjbm",
+    "Caption": "Recalled Preppy Goose Pajama Set"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Preppy2.png?VersionId=iv1xA40pmRNVRa_VRL80CIJCCa7X.x5M",
+    "Caption": "“Preppy Goose” and the size are printed on a sewn-in neck label of the recalled pajama sets"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Preppy3.png?VersionId=ISRbcR6sKa3I_5KYibRgcmua5Y3M4cgJ",
+    "Caption": "“RN# 133939” “LOT # FW25PJ” and “DATE AUG 2025” are printed on a side-seam label of the recalled Preppy Goose pajama sets."
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nChildren’s boutiques and gift stores nationwide and online at Limeapple.com, Maisonette.com, Nordstrom.com and other websites from September 2025 through January 2026 for about $62.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [
+   {
+    "Name": "Girl & Company Inc, dba Preppy Goose, of Canada",
+    "CompanyID": ""
+   }
+  ],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled children’s pajamas violate the mandatory flammability safety standard for children’s sleepwear, posing a risk of serious burn injuries or death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the pajamas immediately and contact Preppy Goose for a full refund or $62 store credit. Consumers will be asked to destroy the pajamas by cutting the pants in half and send a photo of the destroyed garments to operations@limeapple.com. Consumers should then dispose of the recalled product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": null
+}

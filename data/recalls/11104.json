@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11104,
+  "RecallNumber": "27142",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves the S1 Dry Flush Sealing Toilets and S1 Adapter Kits that use a rechargeable lithium-ion battery pack. The toilets and adapter kits are intended for use in RVs, vans, cabins, boats and tiny spaces. The toilets are colored white or gray (sold as “Noir”). The adapter kit components are black in color and are used to convert CompoCloset Cuddy or Cuddy Lite composting toilets into sealing toilets. S1 toilets sold as the 12V version, which have no battery and run directly from 12V power, are not included in this recall.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+  "Title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+  "ConsumerContact": "CompoCloset email at s1-support@compocloset.com or online at  https://compocloset.com/pages/recall and click on “Product Recalls” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "S1 Dry Flush Sealing Toilets and S1 Adapter Kits",
+    "Description": "",
+    "Model": "",
+    "Type": "Toilets",
+    "CategoryID": "472",
+    "NumberOfUnits": "About 451"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/CompoCloset1.png?VersionId=thtbgpPxA0nwVQNy6xkmZrhJK5ydOLfJ",
+    "Caption": "Recalled CompoCloset S1 Dry Flush Sealing Toilets"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/CompoCloset2.png?VersionId=K7.mWJStZWs73Lh7MwgYcab0JyyQeUWa",
+    "Caption": "Recalled Battery Pack Location in the CompoCloset S1 Dry Flush Sealing Toilets"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/CompoCloset3.jpg?VersionId=G8Bx6ffP4BOMBsQoj87wrUMb6.mpjgVV",
+    "Caption": "Recalled CompoCloset S1 Adapter Kit"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "CompoCloset Ltd., of the United Kingdom",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nCompoCloset.com and kickstarter.com from March 2026 through September 2026 for between $330 and $1,500.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "United States"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The lithium-ion batteries in the recalled S1 Dry Flush Sealing Toilets and S1 Adapter Kits do not prevent charging below zero degrees Celsius (32 degrees Fahrenheit), which can cause battery damage, an internal short circuit and a thermal event, posing a risk of serious injury or death from a fire hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled toilets and adapters immediately, unplug them from all power sources and contact CompoCloset for a full refund or repair. Consumers will need to register with CompoCloset at https://compocloset.com/pages/recall.  For a full refund in the form of the original payment, consumers must have purchased the products directly from CompoCloset.com. Owners who received the products as Kickstarter rewards are eligible for a free repair. \n\nFor the repair, CompoCloset will mail consumers both a free 12V bypass cable with a 12V auxiliary plug (cigarette-lighter-style plug), a new battery and instruction manuals. The bypass cable allows the toilet to run on 12V power without the battery. Consumers should dispose of the recalled batteries in accordance with local and state regulations.   \n\nNote: Do not throw the recalled lithium-ion battery or device in the trash, the general recycling stream (e.g., street-level or curbside recycling bins), or used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact that office ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   },
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ "ai": null
+}

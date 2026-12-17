@@ -1,0 +1,84 @@
+{
+ "record": {
+  "RecallID": 11101,
+  "RecallNumber": "27137",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Vuly Play’s home playground equipment: the Vuly Max 2.1 swing sets and the Quest 2.1 monkey bar playsets. Only the sets’ swing seat, sold individually as an add-on accessory and as part of the playground equipment, is included in this recall. The swing’s plastic seat is cream in color with black hanging side ropes and hardware. Both playsets have a black metal frame and a shade cover and were sold in varying sizes and configurations. The Max 2.1 swing sets have an overhead bar for hanging add-on accessories and a built-in soccer goal. The Quest 2.1 monkey bar playsets have a climbing frame with overhead horizontal monkey bars and attachment points for the add-on accessories.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+  "Title": "American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard",
+  "ConsumerContact": "Vuly Play Group toll-free at 833-333-8888 from 10 a.m. to 7 p.m. ET, Monday through Friday, email at recall@vulyplay.com or online at Vulyplay.com/en-US/seat-swing-recall or www.vulyplay.com/en-US and click on “Product Recall” at the bottom of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Vuly Play Max 2.1 Swing Sets and Quest 2.1 Monkey Bar Playsets",
+    "Description": "",
+    "Model": "",
+    "Type": "Swings or Swing Sets",
+    "CategoryID": "722",
+    "NumberOfUnits": "About 9,236 (In addition, about 1,278 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/vuly-seat-swing-v1-recalled-due-fall-hazard"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/American1.gif?VersionId=hnvqd9OM.GGkzGOBrhPkULY2PXtaRHv6",
+    "Caption": "Recalled Vuly Play swing, sold individually and as part of the Vuly Max 2.1 swing set and the Vuly Quest 2.1 monkey bar playset."
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/American2.jpg?VersionId=RGdcXWENuFaTV.RqbMpVx3jQeEbmu9k0",
+    "Caption": "Recalled Swing on Vuly Max 2.1 Swing Set"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/American3.jpg?VersionId=qNRp8.zNNGOmUHR757yKlJ50bxyltT8_",
+    "Caption": "Recalled Swing on Vuly Quest 2.1 Monkey Bar Playset"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "American Play has received 381 reports worldwide, including 230 in the United States, of the swing’s seat detaching from the playground. The incidents resulted in seven worldwide injuries, including one in the United States, to the neck, arms, legs and back; bruises and a broken wrist."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nVulyplay.com from October 2025 through September 2026 for between $30 and $59 for the individual swing and for between $1,050 and $4,000 for the playground equipment.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Vuly Play Group, dba American Play LLC, of Los Angeles, California",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The swing’s seats in the playground equipment can detach, posing a risk of serious injury from fall hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the swing’s seats immediately and contact Vuly Play for a free replacement swing seat, including shipping and swing removal instructions."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ "ai": null
+}
