@@ -1,0 +1,81 @@
+{
+ "record": {
+  "RecallID": 11117,
+  "RecallNumber": "27148",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Funride 36V 500W Electric Youth All-Terrain Vehicles (ATVs), sold under Wayfair SKU FNOI1002. The youth ATVs come in blue, black, red, and red/black colors. The youth ATVs do not have any distinguishing labels. ",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+  "Title": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+  "ConsumerContact": "Right Way Light at 917-204-9896 from 9 a.m. to 5 p.m. ET Monday through Friday, or email joyracer@163.com.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Funride Youth All-Terrain Vehicles (ATVs)",
+    "Description": "",
+    "Model": "",
+    "Type": "All Terrain Vehicles (ATVs)",
+    "CategoryID": "1817",
+    "NumberOfUnits": "About 150"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Right1.png?VersionId=7tEkfKglXJJprlm1nfQNuG0QBpMevk5D",
+    "Caption": "Recalled Funride Youth ATV, SKU FNOI1002 (black)"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Right2.png?VersionId=1F_sc5CTTRUWOgSxyQQBbvlCfIcYXUNF",
+    "Caption": "Recalled Funride Youth ATV, SKU FNOI1002 (blue)"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nWayfair.com from September 2025 through May 2026 for about $560.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Right Way Light, LLC, of Denver, Colorado",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled youth ATVs violate the federal mandatory ATV safety standard, posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard.  \n\n\nAdditionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled youth ATVs immediately and contact Right Way Light for a full refund. Consumers will be asked to call 917-204-9896 or email joyracer@163.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up and transportation."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Right Way Light has recalled about 150 Funride electric youth ATVs because they fail to meet federal safety standards, creating a severe crash hazard that could cause serious injury or death. The vehicles are missing required brake lights to alert other drivers and fail to meet mechanical suspension rules. Additionally, the company did not have a federally mandated safety action plan to provide essential rider training and guidance.",
+  "next_steps": "Owners should stop using these youth ATVs right away and contact Right Way Light to obtain a full refund. To register and schedule free pickup and transportation for the return, call 917-204-9896 or email joyracer@163.com.",
+  "model": "gemini-3.8-flash"
+ }
+}

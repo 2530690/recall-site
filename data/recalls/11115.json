@@ -1,0 +1,76 @@
+{
+ "record": {
+  "RecallID": 11115,
+  "RecallNumber": "27151",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001. The blinds come in bamboo color and measure 72 inches long and 35 inches wide. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail and cords used to raise and lower the blinds. The blinds do not have any labels. ",
+  "URL": "https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+  "Title": "ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+  "ConsumerContact": "ZZZTLI by email at imsgviforecall@outlook.com ",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "IMSGVIFO Roll-Up Bamboo Blinds",
+    "Description": "",
+    "Model": "",
+    "Type": "Blinds, Shades & Cords",
+    "CategoryID": "1853",
+    "NumberOfUnits": "About 210"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/ZZZTLI1.png?VersionId=Q1s3zt_aLbWEXwDpefxi5JH71snhgNR1",
+    "Caption": "Recalled IMSGVIFO Roll-Up Bamboo Blind"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nAmazon.com from November 2025 through October 2026 for about $35.",
+    "CompanyID": ""
+   },
+   {
+    "Name": "Shaanxi Kakatengfan Trading Co., Ltd., dba ZZZTLI, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled blinds immediately and contact ZZZTLI for a full refund. Consumers will be asked to destroy the blinds by cutting the cords and writing “RECALLED” on the blinds’ headrail in permanent marker. A photo of the destroyed product should be sent to imsgviforecall@outlook.com. Consumers should then dispose of the product."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "ZZZTLI has recalled about 210 IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001, because they do not meet federal safety regulations for window coverings. The blinds feature long operating cords and reachable inner cords that present severe strangulation and entanglement risks to children.",
+  "next_steps": "Stop using the blinds immediately and contact ZZZTLI to receive a full refund. To complete the process, cut the cords, write \"RECALLED\" on the headrail with a permanent marker, email a photograph showing the destroyed blinds to imsgviforecall@outlook.com, and then discard them.",
+  "model": "gemini-3.8-flash"
+ }
+}

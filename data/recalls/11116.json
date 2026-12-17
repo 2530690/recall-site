@@ -1,0 +1,97 @@
+{
+ "record": {
+  "RecallID": 11116,
+  "RecallNumber": "27141",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves DWA11060 and DWA11080 10” diameter circular saw blades manufactured on or before September 16, 2026. The recalled blades are used on table saws and miter saws. The DWA11080 model blade includes 80 carbide teeth and the packaging advertised using the blades for “fine finish” cutting of hardwood, softwood, trim, sheet goods, melamine, non-ferrous metal, plastics and laminate flooring. The DWA11060 model blade includes 60 carbide teeth and the packaging advertised using the blades for “finish” cutting of hardwood, softwood, trim, sheet goods and melamine. The recalled products are either black with yellow and black printing or yellow with black printing. The recalled DWA11060 and DWA11080 blades were both sold as stand-alone products and in addition, the DWA11060 blades were included in multi-blade combination packs with model number DWA110CMB. All recalled saw blades are marked with the model number “DWA11060” or “DWA11080” and some recalled saw blades have a date code stamped near the arbor hole in the format “2026-Week Number-77.” All blades with model number DWA11060 or DWA11080 and no date code, or a date code with a Week Number less than or equal to 37 are included in the recall.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
+  "Title": "Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards",
+  "ConsumerContact": "Black & Decker toll-free at 800-990-6421 from 8 a.m. to 6 p.m. ET Monday through Friday, email at recall@sbdinc.com or online at https://support.dewalt.com/hc/en-us/p/sawblades_recall or www.dewalt.com and click on “Recall Information” for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "DEWALT DWA11060 and DWA11080 10” Circular Saw Blades",
+    "Description": "",
+    "Model": "",
+    "Type": "Circular Saws",
+    "CategoryID": "1883",
+    "NumberOfUnits": "About 1,132,410 (In addition, about 115,580 in Canada)"
+   }
+  ],
+  "Inconjunctions": [
+   {
+    "URL": "https://recalls-rappels.canada.ca/en/alert-recall/dewalt-circular-saw-blades-recalled-due-puncture-and-laceration-hazards"
+   }
+  ],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Black1.jpg?VersionId=vtkGYlkS4U8GtmATs.42XlYHkPuL2q5r",
+    "Caption": "Recalled DWA11080 DEWALT Circular Saw Blade, Black Version"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Black2.jpg?VersionId=DlNxUbAuLaWEpL8dWkwv.YmkH3HJUxtJ",
+    "Caption": "Recalled DWA11080 DEWALT Circular Saw Blade, Yellow Version"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Black3.jpg?VersionId=nmT3sTk76LmDcA7u0HcKG3tl_uJdgCno",
+    "Caption": "Recalled DWA11060 DEWALT Circular Saw Blade, Black Version"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Black4.jpg?VersionId=4T8g0iloCGrkpfHsesyxzBrm6Br3KfSj",
+    "Caption": "Recalled DWA11060 DEWALT Circular Saw Blade, Yellow Version"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Black5.png?VersionId=WVsxuPqibgen6dYrwQ.6v9iW_6waTJ1h",
+    "Caption": "Location of Date Code Marking on Rear of Blade Near the Arbor Hole, if Present"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "Black & Decker has received 35 reports of detached teeth on the recalled saw blades, including seven consumers hit by detached saw blade teeth. Four consumers received medical treatment for injuries to their head, face or eye, including two consumers whose wounds required stitches and one consumer who experienced permanent vision loss."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold At:\nLowe’s, Ace Hardware, The Home Depot and other stores nationwide and online at lowes.com, amazon.com, acehardware.com, homedepot.com and other stores from August 2021 through October 2026 for between $39 and $50.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Black & Decker (U.S.) Inc., of Towson, Maryland",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "Vietnam"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The saw blade teeth can detach during use, posing a risk of puncture and laceration hazards from impacts by detached pieces.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the recalled saw blades immediately and call or email Black & Decker for a prepaid shipping label to return the recalled product for a full refund. Consumers will be asked to provide their full name, email address, mailing address, model and quantity of recalled saw blade(s) and a receipt photo (if available). A receipt is not required to participate in the recall."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
+ },
+ "ai": {
+  "summary": "Black & Decker has recalled certain DEWALT 10-inch circular saw blades, specifically models DWA11060 and DWA11080. The teeth on these blades can snap off during operation. This defect creates a serious hazard because detached fragments can strike users, causing severe cuts and puncture wounds.",
+  "next_steps": "Immediately stop using the recalled saw blades. Contact Black & Decker by phone or email to request a prepaid shipping label so you can return the blades for a full refund. You will need to provide your contact details and blade information, but a receipt is not required.",
+  "model": "gemini-3.8-flash"
+ }
+}

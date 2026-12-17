@@ -1,0 +1,77 @@
+{
+ "record": {
+  "RecallID": 11118,
+  "RecallNumber": "27154",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Spindrift 5 AL full-suspension mountain bicycles with aluminum alloy frames. The bicycles were sold in silver, lavender and green, and in small and medium frame sizes. The “Propain” logo appears on both sides of the upper portion of the down tube. The serial number is located under the frame on the bottom bracket. Consumers can determine whether their bicycle is affected by entering the serial number on the company’s recall website listed above.",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF",
+  "Title": "Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard ",
+  "ConsumerContact": "Propain toll-free at 888-867-7739 from 9 a.m. to 5 p.m. PT Monday through Friday, email at replacementprograms@propain-bikes.com or online at https://service.propain-bikes.com/en_US/recall-spindrift-5-al-usa and www.propain-bikes.com/US and click on “Recall” at the bottom of the page for more information.   ",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Propain Spindrift 5 AL Mountain Bicycles",
+    "Description": "",
+    "Model": "",
+    "Type": "Bicycles & Accessories",
+    "CategoryID": "1850",
+    "NumberOfUnits": "About 157"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Propain1.png?VersionId=WGOaJiYPh2EFR1uQp3R3RBx61ygiP1UY",
+    "Caption": "Recalled Spindrift 5 AL Mountain Bicycle size small and medium"
+   },
+   {
+    "URL": "https://www.cpsc.gov/s3fs-public/Propain2.png?VersionId=g.SF6yhp7CG62aItZJTeYNNd_Kwr0hxB",
+    "Caption": "Recalled Spindrift 5 AL Mountain Bicycle serial code on bottom bracket"
+   }
+  ],
+  "Injuries": [
+   {
+    "Name": "The firm has received three reports of the frame cracking, including one report of a minor bruising injury."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nPropain-bikes.com from August 2024 through May 2026 for about $4,300.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Propain Bicycles North America, of Vancouver, Washington",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "Taiwan"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled bicycles’ frame can develop a hairline fracture near a weld, causing the head tube to separate, posing a risk of serious injury or death from a fall hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the mountain bikes immediately and visit https://service.propain-bikes.com/en_US/recall-spindrift-5-al-usa to check the bicycle’s serial number. Consumers whose bicycles are included in the recall should register for a free repair. Propain will provide a replacement frame and pay labor costs up to $300 for a local bicycle shop technician to rebuild the bicycle using the replacement frame."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ "ai": null
+}

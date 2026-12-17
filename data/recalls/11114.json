@@ -23,5 +23,9 @@
   "Remedies": [],
   "RemedyOptions": []
  },
- "ai": null
+ "ai": {
+  "summary": "There For You has recalled its OuMuaMua Luau Tiki Bar Banners that feature LED light strips. The product fails to meet mandatory safety standards for items with coin batteries, posing a danger of severe injury or death if a battery is swallowed.",
+  "next_steps": "No specific remedy instructions or options are provided in the recall notice. Consumers can reach There For You by calling 888-370-6610, emailing oumuamua.recall@guasslee.com, or visiting www.guasslee.com for additional information.",
+  "model": "gemini-3.8-flash"
+ }
 }
