@@ -73,5 +73,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Propain has recalled approximately 157 Spindrift 5 AL mountain bicycles because the aluminum frame can develop a hairline crack near a weld. This issue can cause the head tube to detach, creating a dangerous fall hazard that could result in serious injury or death.",
+  "next_steps": "Owners should stop riding the recalled bicycles right away and verify their serial number at https://service.propain-bikes.com/en_US/recall-spindrift-5-al-usa. If the bike is affected, register for a free repair to receive a replacement frame. Propain will also pay up to $300 in labor fees to have a local bike shop technician rebuild the bicycle.",
+  "model": "gemini-3.8-flash"
+ }
 }

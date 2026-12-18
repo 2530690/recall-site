@@ -85,5 +85,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Arbor Scientific has recalled its Model 52-3200 digital stopwatch timers and Model 01-1030 digital calipers because children can easily access the button cell batteries inside. Swallowing these batteries can lead to fatal chemical burns and internal injuries, and the devices are missing required safety warnings.",
+  "next_steps": "Stop using the devices immediately and contact Arbor Scientific to receive a replacement. Owners should email helpdesk@arborsci.com with the subject line “Stopwatch Recall” or “Caliper Recall” and attach a photo showing the product being thrown in the trash.",
+  "model": "gemini-3.8-flash"
+ }
 }

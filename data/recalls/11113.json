@@ -77,5 +77,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Preppy Goose has recalled about 831 children’s satin pajama sets because they fail to meet mandatory safety standards for children's sleepwear flammability. This violation creates a burn hazard that can lead to severe burn injuries or death.",
+  "next_steps": "Stop using the pajamas right away and contact Preppy Goose to choose between a full refund or a $62 store credit. Owners should cut the pajama pants in half, email a picture of the destroyed clothing to operations@limeapple.com, and then throw the items away.",
+  "model": "gemini-3.8-flash"
+ }
 }
