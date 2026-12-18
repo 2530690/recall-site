@@ -80,5 +80,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "CompoCloset has recalled about 451 of its S1 Dry Flush Sealing Toilets and S1 Adapter Kits that operate using rechargeable lithium-ion batteries. The batteries lack a safeguard to prevent charging in freezing conditions below 32 degrees Fahrenheit (zero degrees Celsius). This flaw can damage the battery, lead to an internal short circuit, and trigger a fire that could cause severe injury or death.",
+  "next_steps": "Immediately stop using and unplug the recalled toilets and adapters, then register at https://compocloset.com/pages/recall to choose a remedy. Customers who purchased directly from CompoCloset.com are eligible for a full refund, while Kickstarter backers can get a free repair kit that includes a replacement battery, a 12V bypass cable, and instructions. Do not throw the old batteries in household trash or regular recycling bins; instead, follow local and state regulations for hazardous waste disposal.",
+  "model": "gemini-3.8-flash"
+ }
 }

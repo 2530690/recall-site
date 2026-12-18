@@ -81,5 +81,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Bashert has recalled about 135 Greaton, Treaton, and Nutan mattresses because they fail to meet mandatory safety standards for flammability. This violation creates a dangerous fire hazard that could result in severe injury or death.",
+  "next_steps": "Stop sleeping on the mattress immediately and contact Bashert to claim a full refund. You will need to write \"RECALLED\" in permanent marker on the top surface, email a picture of the marked mattress to BashertMattressRecall@gmail.com, and then throw the mattress away.",
+  "model": "gemini-3.8-flash"
+ }
 }
