@@ -77,5 +77,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Vanderhall has expanded its recall of model year 2024 through 2026 Brawley GTS Electric Recreational Off-road Vehicles. The steering shaft can loosen or disconnect, causing drivers to lose steering control. This defect poses a serious crash hazard that can result in severe injury or death.",
+  "next_steps": "Owners must stop using the recalled vehicles immediately. Contact an authorized dealer to set up a free repair, where a technician will install new hardware to keep the steering shaft from loosening.",
+  "model": "gemini-3.8-flash"
+ }
 }

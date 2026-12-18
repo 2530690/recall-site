@@ -69,5 +69,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Guangdong Global Lihua Technology Group has recalled Anrli Youth electric ATVs because they violate federal safety regulations. The vehicles lack required brake lights and fail mechanical suspension standards, which creates a dangerous crash hazard that could result in severe injury or death. They also were distributed without an approved safety action plan meant to provide rider training and age guidelines.",
+  "next_steps": "Stop using the recalled ATVs immediately. Contact Guangdong Global Lihua Technology Group by calling 917-216-4138 or emailing wylewa@163.com to register for a full refund. The company will provide instructions to return the vehicle, including free pickup and shipping.",
+  "model": "gemini-3.8-flash"
+ }
 }
