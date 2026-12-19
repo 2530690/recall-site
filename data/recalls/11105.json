@@ -69,5 +69,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "LiCB has expanded its recall of silver CR1225 button cell and CR1632 coin 3V batteries. The products lack the child-resistant packaging and required warning labels mandated by Reese's Law. If ingested, these batteries can lead to internal chemical burns, severe bodily injury, or death.",
+  "next_steps": "Immediately stop using the batteries and store them in a secure location away from children. Contact LiCB by email at LiCBCoinBatteryrecall@outlook.com to obtain a full refund. You should discard or recycle the batteries following your local hazardous waste rules.",
+  "model": "gemini-3.8-flash"
+ }
 }

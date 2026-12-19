@@ -80,5 +80,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "Forney has recalled its 50-foot premium pressure washer hoses with item number 75183. Under pressure, the hose fittings can leak water or violently break off. This defect creates serious hazards of being burned by hot water or injured by flying parts.",
+  "next_steps": "Stop using the hose immediately and return it to the retailer where it was purchased to receive a full refund. If you are not certain whether your hose is part of the recall, stop using it and contact Forney for help.",
+  "model": "gemini-3.8-flash"
+ }
 }

@@ -77,5 +77,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "CLAM Outdoors has recalled approximately 3,000 rechargeable hand warmers with model number OC-H01. The built-in lithium-ion batteries and electrical parts can overheat and catch fire. This defect poses severe fire and burn hazards that could cause critical injuries or death.",
+  "next_steps": "Stop using the devices immediately and contact CLAM Outdoors to receive either a full refund or a $50 store credit. Visit https://clamoutdoors.com/pages/hand-warmer-recall to get a claim number, write \"Recalled\" on the product in permanent marker, and email a photo showing the marking and model to recall@clamoutdoors.com. Finally, dispose of the device following local and state hazardous waste guidelines instead of throwing it in standard trash or curbside recycling.",
+  "model": "gemini-3.8-flash"
+ }
 }

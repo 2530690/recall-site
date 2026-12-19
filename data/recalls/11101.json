@@ -80,5 +80,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "American Play has recalled the plastic swing seats sold individually and alongside Vuly Max 2.1 swing sets and Quest 2.1 monkey bar playsets. The seats can detach from the playground frames, creating a dangerous fall hazard for users. This defect has caused several reported injuries, including bruises, broken bones, and harm to the back, neck, and limbs.",
+  "next_steps": "Stop using the recalled swing seats right away. Contact Vuly Play to obtain a free replacement seat, which includes free shipping and instructions on how to remove the original swing.",
+  "model": "gemini-3.8-flash"
+ }
 }
