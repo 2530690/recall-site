@@ -69,5 +69,9 @@
    }
   ]
  },
- "ai": null
+ "ai": {
+  "summary": "iGarden has recalled about 1,789 P-series swim jets because they fail to meet federal pool and spa entrapment safety standards. This defect poses a risk of swimmers getting trapped underwater, and the products also lack required safety markings and proper instructions. One incident has already been reported involving hair getting caught in a swim jet.",
+  "next_steps": "Owners should immediately unplug the swim jets and stop using them. You should contact iGarden to request a prepaid shipping label to send the unit back for destruction, which will qualify you for a full refund.",
+  "model": "gemini-3.8-flash"
+ }
 }
